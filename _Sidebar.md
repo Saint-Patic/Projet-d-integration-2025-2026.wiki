@@ -10,7 +10,7 @@
 - [Testing](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Testing)
 - [Sécurité](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Sécurité)
 - [Hébergement - Déploiement](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Hébergement---Déploiement)
-- [Devops - CI/CD - Outils](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Devops---CI-CD---Outils)
+- [Devops - CI/CD - Outils](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Devops-CI-CD-Outils)
 - [GDPR](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/GDPR)
 - [RSE](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/RSE)
 - [A mettre en avant](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/A-mettre-en-avant)
