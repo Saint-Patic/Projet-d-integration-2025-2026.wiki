@@ -2,6 +2,8 @@
 
 ## Nom du projet
 
+****
+
 ## Membres du groupe
 
 | Nom     | Prénom  | Pseudo GitHub |
@@ -13,6 +15,8 @@
 | Wu      | Jiale   | Panda05782    |
 
 ## Idée du projet
+
+Notre projet consiste à récupérer les données de joueurs d'ultimate frisbee comme sa vitesse, sa position, ... afin de les afficher sur un site web. Le site web  
 
 # B. lien vers le résumé des activités
 
