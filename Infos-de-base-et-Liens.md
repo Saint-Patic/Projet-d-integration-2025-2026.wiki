@@ -2,7 +2,7 @@
 
 ## Nom du projet
 
-****
+**_RizzBee_**
 
 ## Membres du groupe
 
@@ -16,7 +16,8 @@
 
 ## Idée du projet
 
-Notre projet consiste à récupérer les données de joueurs d'ultimate frisbee comme sa vitesse, sa position, ... afin de les afficher sur un site web. Le site web  
+Notre projet consiste à récupérer les données de joueurs d'ultimate frisbee comme sa vitesse, sa position, ... afin de les afficher sur un site web. Le site web permettra de review les matchs à partir des données des joueurs. En plus de revoir le match, il sera possible de gérer les équipes et de comparer les statistiques de joueurs.
+Les données seraient récupérées via des puces sur les joueurs et des capteurs placés dans les 4 coins du terrain avec des positions GPS.
 
 # B. lien vers le résumé des activités
 
