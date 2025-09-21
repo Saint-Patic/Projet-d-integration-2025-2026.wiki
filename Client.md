@@ -2,10 +2,6 @@
 
 # B. Desciption des utilisateurs cibles
 
-- User :
-- Joueur :
--
-
 # C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 | N°  | date     | durée |
