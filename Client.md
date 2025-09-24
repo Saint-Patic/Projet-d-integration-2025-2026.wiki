@@ -15,4 +15,6 @@
 
 ### questions à poser
 
+- fonctionnalités prioritaires
+
 ### prises de notes
