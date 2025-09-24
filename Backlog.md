@@ -13,4 +13,9 @@
 - **C** : Capteurs
 - **EM** : Enregistrement Match
 
-# C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
+# C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
+- must have :
+- should have :
+- could have : 
+- won't have : 
+
