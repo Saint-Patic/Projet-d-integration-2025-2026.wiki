@@ -1,9 +1,16 @@
 # A. Liste et description des différents types d'utilisateurs
 
-- User :
-- Joueur :
--
+- **Utilisateur** : Personne qui utilise l'application
+- **Joueur** : Personne sur le terrain qui aura un capteur
+- **Coach** : Personne qui peut être un joueur ou un utilisateur
 
 # B. Liste des Epic imaginés
+
+- **TT** : Taches Techniques
+- **GU** : Gestion Utilisateurs
+- **IJ** : Interaction Joueur
+- **VDM** : Visualisation Données Match
+- **C** : Capteurs
+- **EM** : Enregistrement Match
 
 # C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
