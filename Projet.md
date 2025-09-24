@@ -8,7 +8,7 @@ Notre projet vise à développer une solution complète d'analyse et de visualis
 
 Le système de collecte repose sur une infrastructure technologique composée de :
 
-- **Puces électroniques portées par les joueurs** : Chaque joueur sera équipé d'une puce permettant de tracker sa position, sa vitesse, ses déplacements et autres métriques de performance en temps réel
+- **Puces électroniques portées par les joueurs** : Chaque joueur sera équipé d'une puce permettant de _tracker_ sa position, sa vitesse, ses déplacements et autres métriques de performance en temps réel
 - **Réseau de capteurs GPS** : Quatre capteurs stratégiquement placés aux quatre coins du terrain formeront un système de triangulation précis pour localiser les joueurs et leurs mouvements avec une haute précision
 
 ## Données collectées
@@ -26,9 +26,9 @@ Le système capturera diverses métriques de performance incluant :
 
 Les données collectées alimenteront une application web complète offrant :
 
-### Fonctionnalités de review de match
+### Fonctionnalités de _review_ de match
 
-- **Visualisation temporelle** : Replay animé des matchs avec positionnement des joueurs en 2D
+- **Visualisation temporelle** : Replay animé des matchs avec positionnement des joueurs en 2D (vue du dessus)
 - **Moments clés** : Identification et analyse des actions décisives
 - **Cartes de chaleur** : Zones d'activité et de couverture des joueurs
 
@@ -45,7 +45,7 @@ Les données collectées alimenteront une application web complète offrant :
 
 ## Objectif final
 
-Ce projet révolutionnera l'approche analytique de l'ultimate frisbee en fournissant aux entraîneurs, joueurs et analystes des outils professionnels jusqu'alors inexistants dans ce sport. La solution permettra une amélioration significative des performances individuelles et collectives grâce à une analyse data-driven précise et accessible.
+Ce projet révolutionnera l'approche analytique de l'ultimate frisbee en fournissant aux entraîneurs, joueurs et analystes des outils professionnels jusqu'alors inexistants dans ce sport. La solution permettra une amélioration significative des performances individuelles et collectives grâce à une analyse _data-driven_ précise et accessible.
 
 # A (suite). Maquettes ou schémas en support
 
