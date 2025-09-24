@@ -21,7 +21,7 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 
 - M : MySQL
 - E : Express JS
-- R : React
+- R : React Natif
 - N : Node
 
 # Gestion de donées

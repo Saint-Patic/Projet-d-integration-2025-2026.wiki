@@ -14,8 +14,5 @@
 - **EM** : Enregistrement Match
 
 # C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
-- must have :
-- should have :
-- could have : 
-- won't have : 
 
+[lien github project](https://github.com/users/Saint-Patic/projects/3)
