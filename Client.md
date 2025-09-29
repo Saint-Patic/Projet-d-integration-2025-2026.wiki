@@ -32,6 +32,8 @@ Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnal
 - Sous quel format voulez vous voir les rediffusions (_review_). Nous avions pensez à une vue du dessus 2D est-ce que cela conviandrait ?
 - Quels sont les contraintes de cette application ?
 - Quels sont les fonctionnalités que le coach aura en plus que les joueurs ?
+- L'application doit elle fonctionner hors-ligne ?
+- 
 
 ### prises de notes
 
