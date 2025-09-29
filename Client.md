@@ -1,6 +1,6 @@
 # A. Description du client
 
-Notre client est le coach de l'équipe d'ultimate Frisbee et ancien étudiant de l'EPhec : Aloïs Charlier.
+Notre client est le coach de l'équipe d'ultimate Frisbee et ancien étudiant de l'EPHEC : Aloïs Charlier.
 
 Afin d'améliorer la qualité de ses entrainements, il nous a contacté pour savoir s'il était possible de créer un système pouvant suivre les déplacements des joueurs lors de matchs/entrainements. Grâce à ces données, il saura prévoir des entrainements ciblés par joueur ou corriger des erreurs après avoir regardé une _review_ de match.
 
@@ -12,8 +12,8 @@ L'application cible principalement des coachs sportifs afin de préparer des ent
 
 Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnalités que les coachs:
 
-- les coachs peuvent voir les statistiques des joueurs de son/ses équipe(s) alors que le joueur ne voit que ses statistiques.
-- Le coach donne les permissions de visibilité des statistiques que les joueurs ont accès.
+- Les coachs peuvent voir les statistiques des joueurs de son/ses équipe(s) alors que le joueur ne voit que leurs statistiques.
+- Le coach donne les permissions de visibilité des statistiques auquel les joueurs auront accès.
 
 # C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
@@ -28,7 +28,10 @@ Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnal
 
 ### questions à poser
 
-- fonctionnalités prioritaires
+- Quels sont les fonctionnalités prioritaires qui doivent être implémenter ?
+- Sous quel format voulez vous voir les rediffusions (_review_). Nous avions pensez à une vue du dessus 2D est-ce que cela conviandrait ?
+- Quels sont les contraintes de cette application ?
+- Quels sont les fonctionnalités que le coach aura en plus que les joueurs ?
 
 ### prises de notes
 
