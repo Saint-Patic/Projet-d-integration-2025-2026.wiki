@@ -52,3 +52,29 @@ Ce projet a pour but de changer l'approche analytique de l'ultimate frisbee en f
 # B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 
 # C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
+
+## financières
+
+Nous restons des étudiants et nous voulons proposer un produit accessible au grand public. C'est pourquoi, nous devons faire attention à notre budget
+
+# Techniques terrain et matériel
+
+- Précision de localisation visée: ±0,5–1,5 m en extérieur; latence bout-en-bout < 1–2 s pour suivi quasi temps réel.
+- calibration rapide en début de séance.
+- portée radio couvrant un terrain complet (~100 × 37 m).
+- Autonomie: capteurs joueurs ≥ 2\*30 min; balises terrain ≥ 4–6 h; alertes et gestion de batterie.
+- Confort/sécurité joueur: fixation stable, masse réduite
+- coexistence Wi‑Fi/4G/5G
+
+# Données et logiciel
+
+- Volumétrie: dimensionner stockage (nb joueurs × Hz × durée); export CSV/JSON.
+- Sécurité/RGPD: consentement joueurs, droits d’accès (coach vs joueur), anonymisation, droit à l’oubli.
+- Compatibilité: application Android/iOS.
+- API/intégration: endpoints pour données de match; import listes joueurs/équipes.
+
+# Organisationnelles et financières
+
+- Coût: solution plus abordable que le marché
+- Planning: jalons courts alignés sur réunions (chaque semaine, le mercredi).
+- Documentation/formation
