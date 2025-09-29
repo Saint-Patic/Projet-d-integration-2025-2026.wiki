@@ -1,14 +1,27 @@
 # A. Description du client
 
+Notre client est le coach de l'équipe d'ultimate Frisbee et ancien étudiant de l'EPhec : Aloïs Charlier.
+
+Afin d'améliorer la qualité de ses entrainements, il nous a contacté pour savoir s'il était possible de créer un système pouvant suivre les déplacements des joueurs lors de matchs/entrainements. Grâce à ces données, il saura prévoir des entrainements ciblés par joueur ou corriger des erreurs après avoir regardé une _review_ de match.
+
+Il désire une application téléchargeable sur téléphone ou tablette afin d'avoir un support simple en main lors de son utilisation (en match ou lors des entrainements)
+
 # B. Desciption des utilisateurs cibles
+
+L'application cible principalement des coachs sportifs afin de préparer des entrainements de meilleures qualités et à un prix réduit comparé au marché actuel.
+
+Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnalités que les coachs:
+
+- les coachs peuvent voir les statistiques des joueurs de son/ses équipe(s) alors que le joueur ne voit que ses statistiques.
+- Le coach donne les permissions de visibilité des statistiques que les joueurs ont accès.
 
 # C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
 
 | N°  | date     | durée |
 | --- | -------- | ----- |
-| 1   | 24/09/25 |       |
-| 2   |          |       |
-| 3   |          |       |
+| 1   | 24/09/25 | 1h15  |
+| 2   | 01/10/25 |       |
+| 3   | 08/10/25 |       |
 | 4   |          |       |
 
 ## Réunion n°1
@@ -18,3 +31,5 @@
 - fonctionnalités prioritaires
 
 ### prises de notes
+
+## Réunion n°2

@@ -45,7 +45,7 @@ Les données collectées alimenteront une application web complète offrant :
 
 ## Objectif final
 
-Ce projet révolutionnera l'approche analytique de l'ultimate frisbee en fournissant aux entraîneurs, joueurs et analystes des outils professionnels jusqu'alors inexistants dans ce sport. La solution permettra une amélioration significative des performances individuelles et collectives grâce à une analyse _data-driven_ précise et accessible.
+Ce projet a pour but de changer l'approche analytique de l'ultimate frisbee en fournissant aux entraîneurs, joueurs et analystes des outils professionnels à un prix plus bas que ceux existant dans le domaine du sport. La solution permettra une amélioration des performances individuelles et collectives grâce à aux données précises et accessibles obtenues.
 
 # A (suite). Maquettes ou schémas en support
 
