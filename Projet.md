@@ -69,36 +69,37 @@ Aperçu d’un joueur (coach) :
 
 # B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 
-Suite à plusieurs recherches, l'utilisation des outils pour le sport est très récurent de nos jours. La suivi des positions, l'activité cardiaque, les statistiques (comme l'équilibre, la hauteur de saut, contact avec le sol, etc), les préventions de blessures, l'utilisation de caméra avec plusieurs angles et l'IA. Surtout les sports connus comme le football, le basketball, le rugby, la course, le cyclysme, etc. Mais aussi pour les entrainements. Bien sûre, même dans le frisbee, il y a des applications comme "Statto: Ultimate Frisbee Stats" pour montrer les statistiques(nombres de passes, de bloc,etc), "Ultiapps Frisbee Stat Tracker" qui sert aussi à montrer des statistiques mais aussi la localisation d'où le disque à été attraper et un petit review du match(leurs scores).
+Suite à plusieurs recherches, l'utilisation des outils pour le sport est très récurent de nos jours. La suivi des positions, l'activité cardiaque, les statistiques (comme l'équilibre, la hauteur de saut, contact avec le sol, etc), les préventions de blessures, l'utilisation de caméra avec plusieurs angles et l'IA. Surtout les sports connus comme le football, le basketball, le rugby, la course, le cyclysme, etc. µ
+
+Mais aussi pour les entrainements. Bien sûre, même dans le frisbee, il y a des applications comme "Statto: Ultimate Frisbee Stats" pour montrer les statistiques(nombres de passes, de bloc,etc), "Ultiapps Frisbee Stat Tracker" qui sert aussi à montrer des statistiques mais aussi la localisation d'où le disque à été attraper et un petit review du match(leurs scores).
 
 ## Les outils actuels
 
 Les outils actuels nous donnes déjà beaucoup de fonctionnalité :
-    -Donner les statistiques de l'utilisateur.
-    -Donner la localisation (position, distance parcouru, trajet,etc).
-    -Donner l'état de la santé (suivi de sommeil, fréquence cardiaque,etc).
-    -Review de plusieurs angles par des caméras après le match ou manuellenment.
-    -Capteurs de mouvement.
+
+- Donner les statistiques de l'utilisateur.
+- Donner la localisation (position, distance parcouru, trajet,etc).
+- Donner l'état de la santé (suivi de sommeil, fréquence cardiaque,etc).
+- Review de plusieurs angles par des caméras après le match ou manuellenment.
+- Capteurs de mouvement.
+
 Mais l'un des plus grands inconvénients de ces fonctionnalités ou bien même de ces outils, c'est que c'est très coûteuse comme le GPS qui coûtent des centaines d'euros, les caméras aussi qui montent dans les milliers d'euros. Ceux qui fait que c'est souvent des grands club ou des équipes nationales qui peuvent les utiliser.
 
-## Les différences par rapport à notre projet 
+## Les différences par rapport à notre projet
+
 Le but de notre projet a pour but d'amener une meilleure accessibilitée aux utilisateurs comme les amateurs de sports, des semi-pros ou bien des équipes d'écoles. Mais aussi en fusionnant tout les fonctionnalités qui existe déjà tout en apportant des meilleurs expérience aux utilisateurs. Les reviews des matches sont généralement disponible après un match, les fonctionnalités sont pas tous réunis.
 
 Ceux que notre projet peut répondre à ces limites:
-    -Avoir un systeme/application et des matériaux moins coûteuse mais plus efficace.
-    -Faire un review directement lors du match.
-    -Réunir les fonctionnalités pour facilité l'utilisateur.
-    -Capter la vitesse, la localisation, les passes réussis pendant le match.
-    -Choisir et voir les statistiques du joueur sélectionné.
 
+- Avoir un systeme/application et des matériaux moins coûteuse mais plus efficace.
+- Faire un review directement lors du match.
+- Réunir les fonctionnalités pour facilité l'utilisateur.
+- Capter la vitesse, la localisation, les passes réussis pendant le match.
+- Choisir et voir les statistiques du joueur sélectionné.
 
 # C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
 
-## financières
-
-Nous restons des étudiants et nous voulons proposer un produit accessible au grand public. C'est pourquoi, nous devons faire attention à notre budget
-
-# Techniques terrain et matériel
+## Techniques terrain et matériel
 
 - Précision de localisation visée: ±0,5–1,5 m en extérieur; latence bout-en-bout < 1–2 s pour suivi quasi temps réel.
 - calibration rapide en début de séance.
@@ -107,14 +108,14 @@ Nous restons des étudiants et nous voulons proposer un produit accessible au gr
 - Confort/sécurité joueur: fixation stable, masse réduite
 - coexistence Wi‑Fi/4G/5G
 
-# Données et logiciel
+## Données et logiciel
 
 - Volumétrie: dimensionner stockage (nb joueurs × Hz × durée); export CSV/JSON.
 - Sécurité/RGPD: consentement joueurs, droits d’accès (coach vs joueur), anonymisation, droit à l’oubli.
 - Compatibilité: application Android/iOS.
 - API/intégration: endpoints pour données de match; import listes joueurs/équipes.
 
-# Organisationnelles et financières
+## Organisationnelles et financières
 
 - Coût: solution plus abordable que le marché
 - Planning: jalons courts alignés sur réunions (chaque semaine, le mercredi).
