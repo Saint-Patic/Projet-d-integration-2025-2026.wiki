@@ -49,6 +49,24 @@ Ce projet a pour but de changer l'approche analytique de l'ultimate frisbee en f
 
 # A (suite). Maquettes ou schémas en support
 
+Ecran de base :
+
+![image](https://github.com/user-attachments/assets/0c1eec14-9867-473e-bd51-013629e46b0d)
+
+Vue équipes (coach) et en mode gestion :
+
+![image](https://github.com/user-attachments/assets/42af8503-5f51-476a-8225-671291bfff06)
+
+![image](https://github.com/user-attachments/assets/6b5de9b5-1f52-4702-b5ba-df096424f18e)
+
+Aperçu d’une équipe (coach) :
+
+![image](https://github.com/user-attachments/assets/fea3ec4a-08e7-4fea-85a3-0950e56fcffa)
+
+Aperçu d’un joueur (coach) :
+
+![image](https://github.com/user-attachments/assets/a4566219-fb48-438e-abb3-a9deb2a710d3)
+
 # B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 
 # C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
