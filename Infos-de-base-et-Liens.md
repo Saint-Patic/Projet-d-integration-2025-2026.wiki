@@ -2,7 +2,7 @@
 
 ## Nom du projet
 
-**_RizzBee_**
+**FrisTrack**
 
 ## Membres du groupe
 

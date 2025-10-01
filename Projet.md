@@ -49,6 +49,24 @@ Ce projet a pour but de changer l'approche analytique de l'ultimate frisbee en f
 
 # A (suite). Maquettes ou schémas en support
 
+Ecran de base :
+
+![image](https://github.com/user-attachments/assets/0c1eec14-9867-473e-bd51-013629e46b0d)
+
+Vue équipes (coach) et en mode gestion :
+
+![image](https://github.com/user-attachments/assets/42af8503-5f51-476a-8225-671291bfff06)
+
+![image](https://github.com/user-attachments/assets/6b5de9b5-1f52-4702-b5ba-df096424f18e)
+
+Aperçu d’une équipe (coach) :
+
+![image](https://github.com/user-attachments/assets/fea3ec4a-08e7-4fea-85a3-0950e56fcffa)
+
+Aperçu d’un joueur (coach) :
+
+![image](https://github.com/user-attachments/assets/a4566219-fb48-438e-abb3-a9deb2a710d3)
+
 # B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
 
 Suite à plusieurs recherches, l'utilisation des outils pour le sport est très récurent de nos jours. La suivi des positions, l'activité cardiaque, les statistiques (comme l'équilibre, la hauteur de saut, contact avec le sol, etc), les préventions de blessures, l'utilisation de caméra avec plusieurs angles et l'IA. Surtout les sports connus comme le football, le basketball, le rugby, la course, le cyclysme, etc. Mais aussi pour les entrainements. Bien sûre, même dans le frisbee, il y a des applications comme "Statto: Ultimate Frisbee Stats" pour montrer les statistiques(nombres de passes, de bloc,etc), "Ultiapps Frisbee Stat Tracker" qui sert aussi à montrer des statistiques mais aussi la localisation d'où le disque à été attraper et un petit review du match(leurs scores).
