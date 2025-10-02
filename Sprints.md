@@ -1,8 +1,21 @@
-# A. Sprint Planning Meeting (+responsable) :
+# A. Sprint Planning Meeting (+responsable) : 
+
+
+## Sprint 1 - Planning Poker (du 01/10/2025 au 08/10/2025)
+
+Ce sprint est loin d'être parfait car il s'agit de notre premier sprint et planing poker.
 
 \*\*\* liste des US choisies, total de point (ou heures)
 
+Voici la liste des US concernées par ce sprint :
+
+* TT01 - Création db | 20 points
+* PA01 - affichage des matchs | 10 points
+* PE01 - affichage des équipes | 5 points
+
 \*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
 
 (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche. )
 
