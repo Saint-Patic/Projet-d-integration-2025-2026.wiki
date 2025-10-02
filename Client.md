@@ -37,4 +37,14 @@ Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnal
 
 ### prises de notes
 
+Les fonctionnalités seraient:
+
+- review les matchs avec la positions des joueurs et du frisbee
+- zones les plus couvertes par chaque joueur
+- nombre de passes, efficacité, pertes de disque, passes décisives
+qui passe à qui, fréquence, zones du terrain
+- % de réussite en attaque/défense
+- vue d’ensemble des performances individuelles et collectives
+- mettre en évidence forces et faiblesses
+
 ## Réunion n°2
