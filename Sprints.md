@@ -1,8 +1,8 @@
-# A. Sprint Planning Meeting (+responsable) : 
+# A. Sprint Planning Meeting (+responsable) :
 
-*** liste des US choisies, total de point (ou heures)
+\*\*\* liste des US choisies, total de point (ou heures)
 
-***lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+\*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
 
 (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche. )
 
@@ -14,61 +14,59 @@
 
 <img width="1080" height="450" alt="image" src="https://github.com/user-attachments/assets/ab3f5618-4828-4a00-8957-99adc37bc982" />
 
-
 2. Sprint Planning Meeting
-Action : Organiser le sprint planning avec l’équipe.
-Objectif : Sélectionner les tâches à réaliser pendant le sprint.
+   Action : Organiser le sprint planning avec l’équipe.
+   Objectif : Sélectionner les tâches à réaliser pendant le sprint.
 
 3. Validation du résultat du sprint planning
 
 Mettre lien image ici :)
 
-
 4. Mini rapport de sprint
-Informations générales
-Sprint : Sprint 1
-Période : 01/10 - 08/10
-Participants : 5
-Objectifs : Avancer sur le projet
-Vélocité
-Nombre de tâches prévues : [à compléter]
-Nombre de tâches terminées : [à compléter]
-Vélocité : [à compléter]
+   Informations générales
+   Sprint : Sprint 1
+   Période : 01/10 - 08/10
+   Participants : 5
+   Objectifs : Avancer sur le projet
+   Vélocité
+   Nombre de tâches prévues : [à compléter]
+   Nombre de tâches terminées : [à compléter]
+   Vélocité : [à compléter]
 
-# B. Daily Scrum Meeting (+responsable) : 
+# B. Daily Scrum Meeting (+responsable) :
 
-***Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
+\*\*\*Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 
-*** Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
+\*\*\* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
 
 (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
 
-# C. Sprint Review (+responsable) : 
+# C. Sprint Review (+responsable) :
 
-*** Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
+\*\*\* Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
 
-*** Quel est l'impact sur la suite du projet ? 
+\*\*\* Quel est l'impact sur la suite du projet ?
 
 (Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
 
 (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
 
-# D. Sprint Retrospective (+responsable) : 
+# D. Sprint Retrospective (+responsable) :
 
-*** Comment le sprint s'est-il déroulé ?
+\*\*\* Comment le sprint s'est-il déroulé ?
 
-*** Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
+\*\*\* Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
 
-*** Qu'est-ce qui s'est bien passé
+\*\*\* Qu'est-ce qui s'est bien passé
 
-*** Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
+\*\*\* Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
 
-*** Que pensez-vous…
+\*\*\* Que pensez-vous…
 
-***** des résultats obtenus ?
+**\*** des résultats obtenus ?
 
-*****  de l'efficacité de l'équipe ? Des relations dans l'équipe ?
+**\*** de l'efficacité de l'équipe ? Des relations dans l'équipe ?
 
-***** de vos méthodes de tavail ? Des outils que vous utilisez ?
+**\*** de vos méthodes de tavail ? Des outils que vous utilisez ?
 
-***** de ce que vous pouriez faire pour améliorer votre productivité ?
+**\*** de ce que vous pouriez faire pour améliorer votre productivité ?
