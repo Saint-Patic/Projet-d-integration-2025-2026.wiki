@@ -12,7 +12,7 @@
 
 1. Validation du backlog
 
-<img width="1080" height="360" alt="image" src="https://github.com/user-attachments/assets/bc6050ae-5b45-4539-ac26-a9b48333e00c" />
+<img width="1080" height="450" alt="image" src="https://github.com/user-attachments/assets/ab3f5618-4828-4a00-8957-99adc37bc982" />
 
 
 2. Sprint Planning Meeting
