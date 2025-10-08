@@ -33,7 +33,7 @@ On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
 
 3. Validation du résultat du sprint planning
 
-Mettre lien image ici :)
+<img width="1080" height="450" alt="image" src="https://github.com/user-attachments/assets/0d25e561-dfac-4aad-8cf1-3a15e6e7f0f0" />
 
 4. Mini rapport de sprint
    Informations générales
