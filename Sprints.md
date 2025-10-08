@@ -50,6 +50,8 @@ Mettre lien image ici :)
 
 \*\*\*Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 
+On a énormément communiqué entre nous pendant cette semaine car la plupart du temps on a travaillé ensemble. On se retrouvait principalement à l'ephec pour une bonne ambiance de travail. Notre outil principal de communication est et restera Discord.
+
 \*\*\* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
 
 (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
