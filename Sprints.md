@@ -42,9 +42,9 @@ On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
    Participants : 5
    Objectifs : Avancer sur le projet
    Vélocité
-   Nombre de tâches prévues : [à compléter]
-   Nombre de tâches terminées : [à compléter]
-   Vélocité : [à compléter]
+   Nombre de tâches prévues : 3
+   Nombre de tâches terminées : 8
+   Vélocité : +35
 
 # B. Daily Scrum Meeting (+responsable) :
 
@@ -53,6 +53,8 @@ On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
 On a énormément communiqué entre nous pendant cette semaine car la plupart du temps on a travaillé ensemble. On se retrouvait principalement à l'ephec pour une bonne ambiance de travail. Notre outil principal de communication est et restera Discord.
 
 \*\*\* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
+
+On se voit plusieurs fois par semaine mais pas tout les jours, cette méthode fonctionne bien pour l'instant donc on va essayer de la garder pour les prochains sprints. On se retrouve la plupart du temps durant nos pauses ou après les cours.
 
 (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
 
