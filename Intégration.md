@@ -19,7 +19,7 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 
 ## stack (_à confirmer_)
 
-- M : MySQL
+- M : Mariab(MySQL)
 - E : Express JS
 - R : React Natif
 - N : Node
