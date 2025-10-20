@@ -1,8 +1,21 @@
-# A. Sprint Planning Meeting (+responsable) :
+# A. Sprint Planning Meeting (+responsable) : 
+
+
+## Sprint 1 - Planning Poker (du 01/10/2025 au 08/10/2025)
+
+Ce sprint est loin d'être parfait car il s'agit de notre premier sprint et planing poker.
 
 \*\*\* liste des US choisies, total de point (ou heures)
 
+Voici la liste des US concernées par ce sprint :
+
+* TT01 - Création db | 20 points
+* PA01 - affichage des matchs | 10 points
+* PE01 - affichage des équipes | 5 points
+
 \*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
 
 (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche. )
 
@@ -20,7 +33,7 @@
 
 3. Validation du résultat du sprint planning
 
-Mettre lien image ici :)
+<img width="1080" height="450" alt="image" src="https://github.com/user-attachments/assets/0d25e561-dfac-4aad-8cf1-3a15e6e7f0f0" />
 
 4. Mini rapport de sprint
    Informations générales
@@ -29,15 +42,19 @@ Mettre lien image ici :)
    Participants : 5
    Objectifs : Avancer sur le projet
    Vélocité
-   Nombre de tâches prévues : [à compléter]
-   Nombre de tâches terminées : [à compléter]
-   Vélocité : [à compléter]
+   Nombre de tâches prévues : 3
+   Nombre de tâches terminées : 8
+   Vélocité : +35
 
 # B. Daily Scrum Meeting (+responsable) :
 
 \*\*\*Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 
+On a énormément communiqué entre nous pendant cette semaine car la plupart du temps on a travaillé ensemble. On se retrouvait principalement à l'ephec pour une bonne ambiance de travail. Notre outil principal de communication est et restera Discord.
+
 \*\*\* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
+
+On se voit plusieurs fois par semaine mais pas tout les jours, cette méthode fonctionne bien pour l'instant donc on va essayer de la garder pour les prochains sprints. On se retrouve la plupart du temps durant nos pauses ou après les cours.
 
 (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
 
