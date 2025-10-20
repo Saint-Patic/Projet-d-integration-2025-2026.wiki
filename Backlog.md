@@ -6,12 +6,15 @@
 
 # B. Liste des Epic imaginés
 
-- **TT** : Taches Techniques
-- **GU** : Gestion Utilisateurs
-- **IJ** : Interaction Joueur
-- **VDM** : Visualisation Données Match
 - **C** : Capteurs
 - **EM** : Enregistrement Match
+- **GU** : Gestion Utilisateurs
+- **IJ** : Interaction Joueur
+- **PA** : Page Accueil
+- **PE** : Page Equipe
+- **PP** : Page Profil
+- **TT** : Taches Techniques
+- **VDM** : Visualisation Données Match
 
 # C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
 

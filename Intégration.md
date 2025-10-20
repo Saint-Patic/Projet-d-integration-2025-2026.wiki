@@ -17,12 +17,32 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 
 # Développement Web
 
-## stack (_à confirmer_)
+## stack
 
-- M : MySQL
+- M : MariaDB
 - E : Express JS
 - R : React Natif
 - N : Node
+
+### React Natif
+
+Nous avons choisis _React Natif_ car il nous fallait une application mobile. En effet, il est plus simple d'utiliser son téléphone sur le bord du terrain que d'avoir un ordinateur qui est moins pratique dans ce genre de situation
+
+### MariaDB
+
+#### Avantages de MariaDB
+
+- Bonne gestion des connexions concurrentes et des utilisateurs
+- Excellentes performances pour les applications multi-clients
+- Support des transactions, procédures stockées, vues, triggers
+- Open source, maintenue activement par la communauté
+- Intégration fluide avec Node.js via des modules comme mysql2
+
+#### Inconvénients de MariaDB
+
+- Nécessite une configuration et un serveur dédié
+- Moins pratique pour les très petits projets ou scripts rapides
+- Demande un peu plus de ressources que SQLite
 
 # Gestion de donées
 
