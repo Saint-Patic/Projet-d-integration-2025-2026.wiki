@@ -1,4 +1,4 @@
-## A. Test unitaires + code covergae
+## A. Test unitaires + code coverage
 ## B. Tests d'intégration 
 ## C. Tests End 2 End 
 ## D. Tests physiques
