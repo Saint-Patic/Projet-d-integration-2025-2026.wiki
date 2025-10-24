@@ -6,7 +6,7 @@
 5. [Sprints](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Sprints)
 6. [Technologies](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Technologies)
 7. [Méthodologie](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Méthodologie)
-8. [Architecture / Schémas](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Architectures-Schémas)
+8. [Architecture / Schémas](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Architectures&Schémas)
 9. [Testing](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Testing)
 10. [Sécurité](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Sécurité)
 11. [Hébergement - Déploiement](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Hébergement---Déploiement)
