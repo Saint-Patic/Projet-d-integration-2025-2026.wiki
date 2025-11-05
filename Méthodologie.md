@@ -5,9 +5,13 @@ Nous utilisons Clockify pour enregistrer le temps de travail et nous utilisons d
 Pour la sécurité : 
 
 -Faire habituellement des updates de branches pour éviter les conflits
+
 -Ne jamais coder dans la branche main
+
 -Ne jamais toucher les fichiers qui peuvent changer tous le projet
+
 -Ne pas faire de git push --force dans le terminal
+
 
 ## B. Comment votre code est-il organisé ? Quel linter est utilisé ? Quelles références ou paramétrages utilisez-vous pour votre code ?
 
