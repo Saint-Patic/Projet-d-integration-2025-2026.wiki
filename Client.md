@@ -48,3 +48,4 @@ qui passe à qui, fréquence, zones du terrain
 - mettre en évidence forces et faiblesses
 
 ## Réunion n°2
+12/11/2025 22h
