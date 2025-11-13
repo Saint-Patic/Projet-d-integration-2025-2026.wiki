@@ -1,0 +1,1 @@
+(Avant la présentation finale du projet, tous les membres de l'équipes devront dire leur ressentis et leur avis sur ce projet)
