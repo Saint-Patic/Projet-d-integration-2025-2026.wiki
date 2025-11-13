@@ -61,10 +61,12 @@ On se voit plusieurs fois par semaine mais pas tout les jours, cette méthode fo
 # C. Sprint Review (+responsable) :
 
 \*\*\* Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
+-La démo s'est passé le 12/11/2025, nous avons montrer l'application au client. Le client espère que pour la prochaine fois il pourra voir plus de fonctions dans l'application surtout la partie qui est en rapport avec la localisation.
 
 \*\*\* Quel est l'impact sur la suite du projet ?
 
 (Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
+Pour répondre aux attentes du client nous allons mettre en place la fonction de localisation et tous les autres fonctions qui se lient à celle ci même si il y des problèmes la localisation n'est pas précise. Le client voudrait plus tôt voir une application qui marche et puis nous allons faire plus tard la précision de la localisation.
 
 (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
 
