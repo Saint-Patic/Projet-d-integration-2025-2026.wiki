@@ -33,7 +33,7 @@ Les joueurs peuvent aussi l'utiliser mais ils ont accès à moins de fonctionnal
 - Quels sont les contraintes de cette application ?
 - Quels sont les fonctionnalités que le coach aura en plus que les joueurs ?
 - L'application doit elle fonctionner hors-ligne ?
-- 
+ 
 
 ### prises de notes
 
@@ -49,3 +49,13 @@ qui passe à qui, fréquence, zones du terrain
 
 ## Réunion n°2
 12/11/2025 22h
+
+###But de la réunion n°2
+-Montrer la démo au client
+-Poser des questions aux clients
+-Avis du client
+-Attente du client
+
+###Avis et attente du client
+Le client est assez satisfait lors de la démo mais il voudrait bien pour la prochaine fois avoir la partie de localisation par GPS ou GSM afin d'avoir plus de fonctions dans l'application.
+
