@@ -3,3 +3,14 @@ Qu'il s'agisse d'un site web, d'un livre, d'une vidéo, …
 Mettez également vos références au plus proche de l'information dans les pages wiki.
 Ne pas oublier d'indiquer tout ce qui a été obtenu via une IA générative (type GPT, Copilot, …)
 Indiquer tout ce qui a été généré par IA dans le projet ou sa documentation
+
+##Ressources sur Internet
+##Aide d'IA
+
+-L'utilisation de copilot sur Vscode pour résoudre les problèmes rencontrer lors du codage
+
+##Aide extérieur
+
+-Demande d'aide aux professeurs
+-Demande aux personnes proches pour avoir le matériel
+-Demande aux personnes proches pour la mise en place du serveur back-end
