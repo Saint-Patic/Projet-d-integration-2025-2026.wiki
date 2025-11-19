@@ -7,9 +7,11 @@ Indiquer tout ce qui a été généré par IA dans le projet ou sa documentation
 ##Ressources sur Internet
 ##Aide d'IA
 
--L'utilisation de copilot sur Vscode pour résoudre les problèmes rencontrer lors du codage
+- Utilisation de ```copilot``` sur ```Vscode``` pour résoudre les problèmes rencontrer lors du codage.
 
-##Aide extérieur
+- Utilisation de ```languagetool.org``` pour la correction orthographique.
+
+## Aide extérieur
 
 -Demande d'aide aux professeurs
 -Demande aux personnes proches pour avoir le matériel

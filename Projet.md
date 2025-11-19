@@ -2,13 +2,13 @@
 
 ## Vue d'ensemble du projet
 
-Notre projet vise à développer une solution complète d'analyse et de visualisation des données de performance pour l'ultimate frisbee. Il s'agit d'un système innovant qui combine la collecte de données en temps réel sur le terrain avec une plateforme web d'analyse avancée.
+Notre projet vise à développer une solution complète d'analyse et de visualisation des données de performance pour ```l'Ultimate frisbee```. Il s'agit d'un système innovant qui combine la collecte de données en temps réel sur le terrain avec une plateforme web d'analyse avancée.
 
 ## Collecte des données
 
 Le système de collecte repose sur une infrastructure technologique composée de :
 
-- **Puces électroniques portées par les joueurs** : Chaque joueur sera équipé d'une puce permettant de _tracker_ sa position, sa vitesse, ses déplacements et autres métriques de performance en temps réel
+- **Puces électroniques portées par les joueurs** : Chaque joueur sera équipé d'une puce permettant de ```tracker``` sa position, sa vitesse, ses déplacements et autres métriques de performance en temps réel
 - **Réseau de capteurs GPS** : Quatre capteurs stratégiquement placés aux quatre coins du terrain formeront un système de triangulation précis pour localiser les joueurs et leurs mouvements avec une haute précision
 
 ## Données collectées
