@@ -9,20 +9,15 @@
 - **C** : Capteurs
 - **EM** : Enregistrement Match
 - **GU** : Gestion Utilisateurs
+- **I** : Idée
 - **IJ** : Interaction Joueur
+- **LT** : Limites Terrain
 - **PA** : Page Accueil
 - **PE** : Page Equipe
 - **PP** : Page Profil
+- **TD** : Tachess diverses
 - **TT** : Taches Techniques
 - **VDM** : Visualisation Données Match
-- **C** : Capteurs
-- **EM** : Enregistrement Match
-- **PA** : Page d'Accueil
-- **PE** : Page d'Equipe
-- **PP** : Page Profil
-- **LT** : Limites Terrain
-- **I** : Idée
-- **TD** : Tachess diverses
 
 # C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
 
