@@ -22,6 +22,7 @@
 - **PP** : Page Profil
 - **LT** : Limites Terrain
 - **I** : Idée
+- **TD** : Tachess diverses
 
 # C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
 
