@@ -22,7 +22,9 @@
 
 ### Architecture de la base de données
 
-![Schéma de la base de données FrisTrack](./schemaDB.png)
+<div style="background-color: white; padding: 20px; border-radius: 8px; display: inline-block;">
+  <img src="./DB.png" alt="Schéma de la base de données FrisTrack" style="max-width: 50%; height: auto;" />
+</div>
 
 **Schéma entité-relation** : Le diagramme ci-dessus illustre la structure complète de la base de données avec les relations entre les différentes tables (users, team, match_frisbee, stats_player_match, etc.).
 
