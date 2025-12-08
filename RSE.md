@@ -26,7 +26,8 @@
 - Utilisation
 
   - Pour utiliser l’application, il suffit d’avoir un compte et d’y connecter son téléphone/un capteur pour récupérer ses postions, ce qui permet ensuite de visualiser le tout.
-    2a) ODD et Économie circulaire
+
+## 2a) ODD et Économie circulaire
 
 - Nous avons tenté de chercher un ODD qui correspondrait à notre projet, en vain. Nous nous sommes donc plutôt penché sur le point 2b et 2c qui suivent.
 
@@ -41,22 +42,22 @@ L’objectif du GREEN-IT est de limiter l’impact environnemental du numérique
 
 - Accessibilité numérique : L’interface est conçue pour être utilisable au clavier et toutes les images disposent de textes alternatifs, les éléments interactifs sont également de grande taille et il n’y a pas d’éléments clignotant ou intrusifs. Cela facilite l’accès aux personnes en situation de handicap visuel ou moteur et permet d'être plus inclusif. Il pourrait néanmoins y avoir plus d’attention encore portée vis-à-vis des points suivant : le contraste entre le texte et l’arrière-plan (on peut personnaliser les couleurs de l’interface donc pas garanti pour l’instant), la taille de texte ajustable, ainsi que la compatibilité avec les lecteurs d’écran. Nous respectons une bonne partie des points présents sur ce site mais avons une marge d’amélioration : https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/
 
-  ### Liste non-exhaustive des points présents sur notre projet :
-
-  - 1.1
-  - 3.1
-  - 3.2
-  - 8.1
-  - 8.3
-  - 8.9
-  - 10.1
-  - 10.2
-  - 10.5
-  - 11.1
-  - 12.1
-  - 12.2
-  - 13.1
-  - 13.2
-  - ...
-
 - Réduire l’impact environnemental : Le volume de données à enregistrer est minimisé au maximum, on réutilise d’anciens appareils et on stock seulement ce qui est nécessaire
+
+### Liste non-exhaustive des points présents sur notre projet :
+
+- 1.1
+- 3.1
+- 3.2
+- 8.1
+- 8.3
+- 8.9
+- 10.1
+- 10.2
+- 10.5
+- 11.1
+- 12.1
+- 12.2
+- 13.1
+- 13.2
+- ...
