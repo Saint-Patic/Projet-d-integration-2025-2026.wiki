@@ -12,7 +12,7 @@
 
 # Jiale Wu
 
-EM01 et EM02
+**EM01** et **EM02**
 
 # Nathan Lemaire
 
