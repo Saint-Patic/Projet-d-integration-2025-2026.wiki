@@ -2,9 +2,9 @@
 
 # Alexis Demarcq
 
-[**PP02 - Pouvoir cliquer sur une pp et zoomer**](<https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/Vid%C3%A9os-US-perso/US_perso.mp4?csf=1&web=1&e=7mt6Nl>)
-
 # Antoine Bontems
+
+[**PP02 - Pouvoir cliquer sur une pp et zoomer**](<https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/Vid%C3%A9os-US-perso/US_perso.mp4?csf=1&web=1&e=7mt6Nl>)
 
 # Cyril Lamand
 
