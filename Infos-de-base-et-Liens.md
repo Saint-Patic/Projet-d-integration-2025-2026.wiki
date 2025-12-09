@@ -21,9 +21,15 @@ Les données seront récupérées via des puces sur les joueurs et des capteurs 
 
 # B. Lien vers le résumé des activités
 
+[excel](<https://ephec.sharepoint.com/:x:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/G06_Rapport-activit%C3%A9s_Retrospective.xlsx?d=w7fbb413dd6284da5ab6b07f3c1935373&csf=1&web=1&e=8a1Dot>)
+
 # C. Lien vers l'application
 
+https://expo.dev/accounts/naifu/projects/FrisTrack/builds/def09102-59e4-4b63-8999-efe677293796
+
 # D. Lien vers le gestionnaire de sources
+
+[Ressources](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/wiki/Ressources)
 
 # E. Lien vers le gestionnaire de tâches
 
