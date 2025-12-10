@@ -15,9 +15,9 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 
 # Sécurité
 
-- Utilisation de ```Argon2id``` pour le hachage de mots de passe.
-- Utilisation des recommandations ```OWASP``` pour la création de mots de passe.
-- Utilisation d'utilisateurs avec moins de droits pour se connecter à la base de données et interdiction de se connecter au root à distance ou avec un mot de passe. Nous forçons la connexion par clé ```ssh```.
+- Utilisation de `Argon2id` pour le hachage de mots de passe.
+- Utilisation des recommandations `OWASP` pour la création de mots de passe.
+- Utilisation d'utilisateurs avec moins de droits pour se connecter à la base de données et interdiction de se connecter au root à distance ou avec un mot de passe. Nous forçons la connexion par clé `ssh`.
 
 # Développement Web
 
@@ -30,7 +30,7 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 
 ### React Natif
 
-Nous avons choisis ```React Natif``` car il nous fallait une application mobile. En effet, il est plus simple d'utiliser son téléphone sur le bord du terrain que d'avoir un ordinateur qui est moins pratique dans ce genre de situation;
+Nous avons choisis `React Natif` car il nous fallait une application mobile. En effet, il est plus simple d'utiliser son téléphone sur le bord du terrain que d'avoir un ordinateur qui est moins pratique dans ce genre de situation;
 
 ### MariaDB
 
@@ -40,13 +40,13 @@ Nous avons choisis ```React Natif``` car il nous fallait une application mobile.
 - Excellentes performances pour les applications multi-clients.
 - Support des transactions, procédures stockées, vues, triggers.
 - Open source, maintenue activement par la communauté.
-- Intégration fluide avec ```Node.js``` via des modules comme ```mysql2```.
+- Intégration fluide avec `Node.js` via des modules comme `mysql2`.
 
 #### Inconvénients de MariaDB
 
 - Nécessite une configuration et un serveur dédié.
 - Moins pratique pour les très petits projets ou scripts rapides.
-- Demande un peu plus de ressources que ```SQLite```.
+- Demande un peu plus de ressources que `SQLite`.
 
 # Gestion de donées
 
@@ -72,13 +72,13 @@ _**en réflection**_
 
 #### Comparaison avec les alternatives
 
-| Caractéristique | Biome | ESLint + Prettier | Deno Lint |
-|-----------------|-------|-------------------|-----------|
-| Vitesse |  25x |  1x | 10x |
-| Configuration | Simple |  Complexe |  Simple |
-| Formatage |  Intégré | Plugin séparé |  Externe |
-| TypeScript |  Natif |  Via plugin |  Natif |
-| Taille install | ~30MB | ~150MB | ~50MB |
+| Caractéristique | Biome   | ESLint + Prettier | Deno Lint |
+| --------------- | ------- | ----------------- | --------- |
+| Vitesse         | 25x     | 1x                | 10x       |
+| Configuration   | Simple  | Complexe          | Simple    |
+| Formatage       | Intégré | Plugin séparé     | Externe   |
+| TypeScript      | Natif   | Via plugin        | Natif     |
+| Taille install  | ~30MB   | ~150MB            | ~50MB     |
 
 ## Implémentation dans FrisTrack
 
@@ -127,24 +127,28 @@ _**en réflection**_
 ### Scripts disponibles
 
 #### Vérification complète
+
 ```bash
 npm run check        # Analyse sans modification
 npm run check:fix    # Analyse + correction automatique
 ```
 
 #### Formatage uniquement
+
 ```bash
 npm run format       # Affiche les changements
 npm run format:fix   # Applique le formatage
 ```
 
 #### Linting uniquement
+
 ```bash
 npm run lint         # Affiche les erreurs
 npm run lint:fix     # Corrige les erreurs auto-fixables
 ```
 
 #### CI/CD
+
 ```bash
 npm run ci           # Mode strict pour intégration continue
 ```
@@ -155,18 +159,19 @@ npm run ci           # Mode strict pour intégration continue
 
 Biome détecte automatiquement :
 
--  Variables non utilisées
--  Code inaccessible (dead code)
--  Comparaisons dangereuses (`==` au lieu de `===`)
--  Promises non attendues (missing `await`)
--  Console.log en production
--  Imports dupliqués
--  Conditions toujours vraies/fausses
--  Accès à des propriétés undefined
+- Variables non utilisées
+- Code inaccessible (dead code)
+- Comparaisons dangereuses (`==` au lieu de `===`)
+- Promises non attendues (missing `await`)
+- Console.log en production
+- Imports dupliqués
+- Conditions toujours vraies/fausses
+- Accès à des propriétés undefined
 
 ### Exemples de Corrections Automatiques
 
 #### Variables non utilisées
+
 ```typescript
 //  Avant
 const apiClient = axios.create({ ... });
@@ -177,6 +182,7 @@ const apiClient = axios.create({ ... });
 ```
 
 #### Comparaisons strictes
+
 ```typescript
 //  Avant
 if (user.id == userId) { ... }
@@ -186,6 +192,7 @@ if (user.id === userId) { ... }
 ```
 
 #### Async/Await manquant
+
 ```typescript
 //  Avant
 async function login() {
@@ -199,9 +206,10 @@ async function login() {
 ```
 
 #### Formatage cohérent
+
 ```typescript
 //  Avant
-const   user={firstname:"John",lastname:"Doe",email:  "john@example.com"}
+const user = { firstname: "John", lastname: "Doe", email: "john@example.com" };
 
 //  Après
 const user = {
@@ -211,7 +219,6 @@ const user = {
 };
 ```
 
-
 ## Impact sur la Sécurité du Code
 
 ### Détection de Vulnérabilités
@@ -219,6 +226,7 @@ const user = {
 Biome aide à prévenir des erreurs courantes qui peuvent mener à des vulnérabilités :
 
 #### 1. Accès non sécurisé aux propriétés
+
 ```typescript
 //  Dangereux
 const email = user.profile.email; // Crash si profile est undefined
@@ -228,6 +236,7 @@ const email = user?.profile?.email;
 ```
 
 #### 2. Validation de types
+
 ```typescript
 //  Type coercion dangereux
 if (userId == "123") { ... }
@@ -237,59 +246,48 @@ if (userId === 123) { ... }
 ```
 
 #### 3. Gestion d'erreurs asynchrones
+
 ```typescript
 //  Erreur non gérée
 async function fetchUser() {
-  const user = await apiClient.get('/users/1'); // Peut échouer
+  const user = await apiClient.get("/users/1"); // Peut échouer
   return user;
 }
 
 //  Avec gestion (Biome détecte le manque)
 async function fetchUser() {
   try {
-    const user = await apiClient.get('/users/1');
+    const user = await apiClient.get("/users/1");
     return user;
   } catch (error) {
-    console.error('Error fetching user:', error);
+    console.error("Error fetching user:", error);
     throw error;
   }
 }
 ```
 
-## Statistiques de Performance
-
-### Temps d'exécution sur FrisTrack
-
-| Opération | ESLint + Prettier | Biome | Gain |
-|-----------|-------------------|-------|------|
-| Lint complet | ~8.5s | ~0.3s | **28x** |
-| Format complet | ~3.2s | ~0.1s | **32x** |
-| Check + Fix | ~11.7s | ~0.4s | **29x** |
-
-### Réduction de la taille
-
-- **node_modules** : -120MB (ESLint + plugins vs Biome)
-- **Temps d'install** : -45% plus rapide
-- **Consommation mémoire** : -60% en moins
-
 ## Bonnes Pratiques Adoptées
 
 ### 1. Vérification systématique avant commit
+
 ```bash
 npm run check:fix
 ```
 
 ### 2. Intégration CI/CD
--  Échec du build si erreurs Biome
--  Formatage vérifié automatiquement
--  Code review facilité (pas de débats sur le style)
+
+- Échec du build si erreurs Biome
+- Formatage vérifié automatiquement
+- Code review facilité (pas de débats sur le style)
 
 ### 3. Standards d'équipe
+
 - **Style de code cohérent** entre tous les développeurs
 - **Revues de code centrées sur la logique**, pas le formatage
 - **Onboarding simplifié** : un seul outil à apprendre
 
 ### 4. Documentation automatique
+
 - Les erreurs Biome documentent les bonnes pratiques
 - Suggestions de correction intégrées
 - Liens vers la documentation officielle
@@ -297,29 +295,15 @@ npm run check:fix
 ## Compétences Développées
 
 ### Aspects techniques
--  **Outillage moderne** : Maîtrise des outils Rust-based
--  **Qualité de code** : Standards professionnels
--  **Performance** : Optimisation du workflow
--  **TypeScript** : Meilleure compréhension des types
+
+- **Outillage moderne** : Maîtrise des outils Rust-based
+- **Qualité de code** : Standards professionnels
+- **Performance** : Optimisation du workflow
+- **TypeScript** : Meilleure compréhension des types
 
 ### Aspects professionnels
--  **Travail d'équipe** : Code homogène
--  **Maintenabilité** : Code plus lisible
--  **Productivité** : Moins de temps sur le formatage
--  **Best practices** : Apprentissage des standards industrie
 
-## Conclusion
-
-L'adoption de Biome dans FrisTrack démontre :
-
-1. **Modernisation du stack technique** avec des outils performants
-2. **Professionnalisation du code** avec des standards stricts
-3. **Amélioration de la sécurité** via la détection précoce d'erreurs
-4. **Optimisation du workflow** de développement
-5. **Préparation au monde professionnel** avec des outils actuels
-
-Biome s'inscrit dans notre démarche de **qualité totale** du projet, couvrant :
-- **Sécurité** (validation, détection d'erreurs)
-- **Performance** (temps de build réduit)
-- **Collaboration** (code uniforme)
-- **Évolutivité** (maintenabilité long terme)
+- **Travail d'équipe** : Code homogène
+- **Maintenabilité** : Code plus lisible
+- **Productivité** : Moins de temps sur le formatage
+- **Best practices** : Apprentissage des standards industrie
