@@ -1,8 +1,10 @@
 # Testing - Projet FrisTrack
 
-## A. Tests unitaires + Code Coverage
+## Nathan
 
-### Framework et Configuration
+### A. Tests unitaires + Code Coverage
+
+#### Framework et Configuration
 
 **Framework utilisé** : Jest
 
@@ -20,7 +22,7 @@
 }
 ```
 
-### Scripts de test disponibles
+#### Scripts de test disponibles
 
 ```bash
 # Exécuter les tests avec coverage
@@ -30,11 +32,11 @@ npm test
 "test": "jest --coverage --verbose"
 ```
 
-### Tests implémentés : Routes Teams et Users
+#### Tests implémentés : Routes Teams et Users
 
 **Fichier** : `server/__tests__/teams.test.js`
 
-#### 1. Tests GET /api/teams/user/:userId
+##### 1. Tests GET /api/teams/user/:userId
 
 | Test Case                     | Description                                  | Assertions                     |
 | ----------------------------- | -------------------------------------------- | ------------------------------ |
@@ -54,12 +56,12 @@ npm test
 
 **Code coverage** :
 
-- ✅ Validation des paramètres
-- ✅ Gestion des cas limites (null, 0, négatif, MAX_INT)
-- ✅ Gestion des erreurs DB
-- ✅ Cas multi-résultats
+- Validation des paramètres
+- Gestion des cas limites (null, 0, négatif, MAX_INT)
+- Gestion des erreurs DB
+- Cas multi-résultats
 
-#### 2. Tests GET /api/users/team-role-attack
+##### 2. Tests GET /api/users/team-role-attack
 
 | Test Case                  | Description                            | Assertions                    |
 | -------------------------- | -------------------------------------- | ----------------------------- |
@@ -79,12 +81,12 @@ npm test
 
 **Code coverage** :
 
-- ✅ Gestion des NULL
-- ✅ Validation ENUM (back, stack, chien, zone)
-- ✅ Performance sur gros volumes
-- ✅ Gestion erreurs réseau/DB
+- Gestion des NULL
+- Validation ENUM (back, stack, chien, zone)
+- Performance sur gros volumes
+- Gestion erreurs réseau/DB
 
-### Mocking Strategy
+#### Mocking Strategy
 
 ```javascript
 // Mock de la pool de connexions DB
@@ -106,7 +108,7 @@ jest.mock("../middleware/auth", () => (req, res, next) => {
 - Rapidité d'exécution
 - Contrôle total des réponses
 
-### Résultats Code Coverage (Estimé)
+#### Résultats Code Coverage (Estimé)
 
 | Métrique       | Valeur | Cible |
 | -------------- | ------ | ----- |
@@ -121,9 +123,9 @@ jest.mock("../middleware/auth", () => (req, res, next) => {
 - Gestion des logs
 - Certains cas edge DB spécifiques
 
-## B. Tests d'intégration
+### B. Tests d'intégration
 
-### Architecture de test d'intégration
+#### Architecture de test d'intégration
 
 **Stack testé** :
 
@@ -131,9 +133,9 @@ jest.mock("../middleware/auth", () => (req, res, next) => {
 [API Routes] → [Database Connection] → [MySQL Procedures]
 ```
 
-### Tests d'intégration réalisés
+#### Tests d'intégration réalisés
 
-#### 1. Flux Authentification complet
+##### 1. Flux Authentification complet
 
 **Scénario** : Login → Récupération données → Vérification token
 
@@ -157,13 +159,13 @@ jest.mock("../middleware/auth", () => (req, res, next) => {
 
 **Points testés** :
 
-- ✅ Communication API → DB
-- ✅ Exécution procédures stockées
-- ✅ Gestion transactions
-- ✅ Validation JWT entre requêtes
-- ✅ Cohérence des données
+- Communication API → DB
+- Exécution procédures stockées
+- Gestion transactions
+- Validation JWT entre requêtes
+- Cohérence des données
 
-#### 2. Flux Gestion d'équipe
+##### 2. Flux Gestion d'équipe
 
 **Scénario** : Récupération équipe → Joueurs → Comptage
 
@@ -184,7 +186,7 @@ jest.mock("../middleware/auth", () => (req, res, next) => {
 - Intégrité référentielle (FK user_id, team_id)
 - Performance sur jointures multiples
 
-#### 3. Flux Matchs utilisateur
+##### 3. Flux Matchs utilisateur
 
 **Scénario** : Récupération matchs d'un joueur
 
@@ -202,7 +204,7 @@ GET /api/matches/user/:userId
 - Performance sur données volumineuses
 - Gestion équipes home/away
 
-### Configuration environnement d'intégration
+#### Configuration environnement d'intégration
 
 ```javascript
 // Test avec vraie DB (non implémenté actuellement)
@@ -219,20 +221,20 @@ afterAll(async () => {
 
 **Recommandations futures** :
 
-- ⚠️ Utiliser une DB de test séparée
-- ⚠️ Docker Compose pour isolation
-- ⚠️ Seeds de données automatisés
-- ⚠️ Rollback après chaque test
+- Utiliser une DB de test séparée
+- Docker Compose pour isolation
+- Seeds de données automatisés
+- Rollback après chaque test
 
-## C. Tests End-to-End (E2E)
+### C. Tests End-to-End (E2E)
 
-### État actuel : Non implémenté
+#### État actuel : Non implémenté
 
 **Framework recommandé** : Detox (React Native) ou Appium
 
-### Scénarios E2E prioritaires
+#### Scénarios E2E prioritaires
 
-#### 1. Flux d'inscription et connexion
+##### 1. Flux d'inscription et connexion
 
 ```
 [User Story]
@@ -252,12 +254,12 @@ Pour accéder à l'application
 
 **Points critiques** :
 
-- ✅ Validation formulaire côté client
-- ✅ Communication API
-- ✅ Stockage AsyncStorage
-- ✅ Navigation après login
+- Validation formulaire côté client
+- Communication API
+- Stockage AsyncStorage
+- Navigation après login
 
-#### 2. Consultation d'équipe
+##### 2. Consultation d'équipe
 
 ```
 [User Story]
@@ -274,7 +276,7 @@ Pour voir mes coéquipiers et leurs rôles
 6. Vérifier rôles (handler/stack, zone/chien)
 ```
 
-#### 3. Consultation de matchs
+##### 3. Consultation de matchs
 
 ```
 [User Story]
@@ -291,7 +293,7 @@ Pour planifier ma présence
 6. Vérifier équipes, date, lieu
 ```
 
-### Configuration E2E recommandée
+#### Configuration E2E recommandée
 
 **Detox (React Native)** :
 
@@ -325,15 +327,15 @@ describe("Login Flow", () => {
 });
 ```
 
-## D. Tests physiques
+### D. Tests physiques
 
-### Tests matériels (Capteurs GPS/Accélération)
+#### Tests matériels (Capteurs GPS/Accélération)
 
 **État** : En phase de réflexion (voir Intégration.md - Électronique)
 
-#### Scénarios de test prévus
+##### Scénarios de test prévus
 
-##### 1. Précision GPS terrain
+###### 1. Précision GPS terrain
 
 **Objectif** : Valider la délimitation du terrain
 
@@ -355,7 +357,7 @@ describe("Login Flow", () => {
 ✓ Temps de détection < 1s
 ```
 
-##### 2. Tracking vitesse joueur
+###### 2. Tracking vitesse joueur
 
 **Objectif** : Mesurer vitesse max et moyenne
 
@@ -377,7 +379,7 @@ describe("Login Flow", () => {
 ✓ Latence enregistrement < 200ms
 ```
 
-##### 3. Détection saut (accéléromètre)
+###### 3. Détection saut (accéléromètre)
 
 **Objectif** : Mesurer hauteur de saut
 
@@ -398,7 +400,7 @@ describe("Login Flow", () => {
 ✓ Pas de faux positifs (course)
 ```
 
-##### 4. Résistance environnementale
+###### 4. Résistance environnementale
 
 **Tests à réaliser** :
 
@@ -409,9 +411,9 @@ describe("Login Flow", () => {
 | **Température** | -5°C à +40°C            | Précision maintenue         |
 | **Batterie**    | Match de 2h             | Autonomie suffisante        |
 
-### Tests d'intégration matériel-logiciel
+#### Tests d'intégration matériel-logiciel
 
-#### 1. Synchronisation données
+##### 1. Synchronisation données
 
 ```
 [Scénario]
@@ -424,7 +426,7 @@ Capteur → Bluetooth → Smartphone → API → DB
 - Upload automatique après reconnexion
 ```
 
-#### 2. Calibration terrain
+##### 2. Calibration terrain
 
 ```
 [Protocole]
@@ -439,11 +441,11 @@ Capteur → Bluetooth → Smartphone → API → DB
 ✓ Génération heatmap positionnement
 ```
 
-## E. Bilan - Stratégie de test FrisTrack
+### E. Bilan - Stratégie de test FrisTrack
 
-### Tests réalisés
+#### Tests réalisés
 
-#### ✅ Tests unitaires (Backend)
+##### Tests unitaires (Backend)
 
 **Portée** : Routes `/api/teams` et `/api/users`
 
@@ -455,21 +457,21 @@ Capteur → Bluetooth → Smartphone → API → DB
 
 **Points forts** :
 
-- ✅ Validation exhaustive des paramètres (types, limites, caractères spéciaux)
-- ✅ Gestion complète des erreurs (400, 404, 500)
-- ✅ Tests des cas limites (NULL, 0, MAX_INT, négatifs)
-- ✅ Simulation erreurs DB (timeout, connection refused)
-- ✅ Mocking propre des dépendances (DB, auth)
+- Validation exhaustive des paramètres (types, limites, caractères spéciaux)
+- Gestion complète des erreurs (400, 404, 500)
+- Tests des cas limites (NULL, 0, MAX_INT, négatifs)
+- Simulation erreurs DB (timeout, connection refused)
+- Mocking propre des dépendances (DB, auth)
 
 **Points à améliorer** :
 
-- ⚠️ Tests frontend inexistants (React Native components)
-- ⚠️ Pas de tests pour routes `/auth`, `/matches`, `/fields`
-- ⚠️ Coverage réel non mesuré (pas de rapport généré)
+- Tests frontend inexistants (React Native components)
+- Pas de tests pour routes `/auth`, `/matches`, `/fields`
+- Coverage réel non mesuré (pas de rapport généré)
 
-### Méthodologie adoptée
+#### Méthodologie adoptée
 
-#### 1. Approche TDD partielle
+##### 1. Approche TDD partielle
 
 **Workflow actuel** :
 
@@ -487,66 +489,38 @@ Capteur → Bluetooth → Smartphone → API → DB
 3. Refactorer (REFACTOR)
 ```
 
-#### 2. Tests par couches
+##### 2. Tests par couches
 
-| Couche       | État                                | Priority |
-| ------------ | ----------------------------------- | -------- |
-| **Database** | ✅ Procédures testées indirectement | Haute    |
-| **API**      | ✅ Routes partiellement testées     | Haute    |
-| **Services** | ⚠️ Non testés séparément            | Moyenne  |
-| **Frontend** | ❌ Aucun test                       | Haute    |
-| **E2E**      | ❌ Non implémenté                   | Moyenne  |
+| Couche       | État                             | Priority |
+| ------------ | -------------------------------- | -------- |
+| **Database** | Procédures testées indirectement | Haute    |
+| **API**      | Routes partiellement testées     | Haute    |
+| **Services** | Non testés séparément            | Moyenne  |
+| **Frontend** | Aucun test                       | Haute    |
+| **E2E**      | Non implémenté                   | Moyenne  |
 
-#### 3. Outils utilisés
+##### 3. Outils utilisés
 
-**Actuels** :
+- Jest (test runner + assertions)
+- Supertest (requêtes HTTP)
+- Mocking natif Jest
 
-- ✅ Jest (test runner + assertions)
-- ✅ Supertest (requêtes HTTP)
-- ✅ Mocking natif Jest
-
-**À ajouter** :
-
-- 📋 @testing-library/react-native (frontend)
-- 📋 Detox (E2E mobile)
-- 📋 Codecov (visualisation coverage)
-- 📋 GitHub Actions (CI/CD automatique)
-
-### Quand les tests sont-ils exécutés ?
-
-**Actuellement** : Manuel uniquement
+#### Quand les tests sont-ils exécutés ?
 
 ```bash
-npm test  # Lancement manuel
-```
-
-**Recommandé** : Automatisation CI/CD
-
-```yaml
-# .github/workflows/tests.yml
-name: Tests
-on: [push, pull_request]
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-      - run: npm ci
-      - run: npm test
-      - run: npm run check # Biome quality
+npm test  -- <fichier de test># Lancement manuel
 ```
 
 **Triggers idéaux** :
 
-- ✅ Avant chaque commit (pre-commit hook)
-- ✅ Sur chaque push (GitHub Actions)
-- ✅ Avant merge PR
-- ✅ Déploiement staging
+- Avant chaque commit (pre-commit hook)
+- Sur chaque push (GitHub Actions)
+- Avant merge PR
+- Déploiement staging
 
-### Comment tester ?
+#### Comment tester ?
 
-#### Backend (API)
+##### Backend (API)
 
 ```bash
 # Tests unitaires
@@ -559,143 +533,3 @@ npm test -- teams.test.js
 # Coverage
 npm test -- --coverage
 ```
-
-#### Frontend (à implémenter)
-
-```bash
-cd FrisTrack
-npm test
-
-# Tests composants
-npm test -- LoginScreen.test.tsx
-
-# Snapshot testing
-npm test -- -u
-```
-
-#### E2E (à implémenter)
-
-```bash
-# iOS
-detox test --configuration ios.sim.debug
-
-# Android
-detox test --configuration android.emu.debug
-```
-
-### Point de vue sur la stratégie de test
-
-#### 🎯 Objectifs atteints
-
-1. **Validation robuste backend**
-
-   - Les routes critiques (teams, users) sont bien testées
-   - Gestion erreurs exhaustive
-   - Confiance élevée dans la stabilité API
-
-2. **Approche professionnelle**
-
-   - Utilisation Jest (standard industrie)
-   - Mocking approprié
-   - Tests lisibles et maintenables
-
-3. **Documentation par les tests**
-   - Les tests servent de spécification
-   - Exemples d'utilisation API clairs
-
-#### ⚠️ Points d'amélioration prioritaires
-
-1. **Coverage incomplet**
-
-   ```
-   Routes testées :     40% (2/5 modules)
-   Frontend testé :      0%
-   E2E implémenté :      0%
-   ```
-
-2. **Pas d'automatisation**
-
-   - Tests manuels uniquement
-   - Risque d'oubli avant commit
-   - Pas de validation pre-merge
-
-3. **Manque de tests d'intégration réels**
-
-   - Mocking de la DB : bon pour unitaires
-   - Manque de tests avec vraie DB
-   - Risque de régressions SQL
-
-4. **Frontend non testé**
-   - Composants React Native : 0 tests
-   - Navigation : non validée
-   - Interactions utilisateur : non testées
-
-#### 🔮 Roadmap tests (6 prochains mois)
-
-**Phase 1 - Court terme (1 mois)**
-
-- [ ] Atteindre 80% coverage routes API
-- [ ] Implémenter tests routes `/auth`, `/matches`, `/fields`
-- [ ] Setup GitHub Actions CI
-- [ ] Pre-commit hooks (tests + Biome)
-
-**Phase 2 - Moyen terme (2-3 mois)**
-
-- [ ] Tests composants React Native critiques (Login, Dashboard)
-- [ ] Tests d'intégration avec DB réelle (Docker)
-- [ ] Snapshot testing UI
-- [ ] Tests services frontend
-
-**Phase 3 - Long terme (4-6 mois)**
-
-- [ ] Suite E2E complète (Detox)
-- [ ] Tests performance (charge API)
-- [ ] Tests sécurité automatisés (OWASP)
-- [ ] Tests physiques capteurs (si matériel disponible)
-
-#### 💭 Réflexion personnelle
-
-**Points positifs** :
-
-- L'équipe a une bonne compréhension de l'importance des tests
-- La qualité des tests écrits est professionnelle
-- La structure permet une extension facile
-
-**Challenges rencontrés** :
-
-- Apprentissage courbe Jest/Mocking
-- Temps limité → priorisation backend
-- Setup environnement test complexe
-
-**Leçons apprises** :
-
-1. **Tester tôt** : Écrire tests en même temps que code = gain de temps
-2. **Mocking intelligent** : Isolation tests vs tests réalistes
-3. **Coverage ≠ Qualité** : Mieux vaut 50% de bons tests que 100% superficiels
-4. **Automatisation essentielle** : Tests manuels = tests oubliés
-
-**Vision future** :
-
-> "Notre objectif est d'atteindre 80% de coverage sur le code critique (auth, équipes, matchs) tout en maintenant des tests lisibles et maintenables. L'automatisation via CI/CD garantira la qualité à chaque commit."
-
-### Métriques de qualité
-
-| Métrique              | Actuel | Objectif Q2 2025 |
-| --------------------- | ------ | ---------------- |
-| **Coverage Backend**  | ~40%   | 80%              |
-| **Coverage Frontend** | 0%     | 60%              |
-| **Tests E2E**         | 0      | 5 scénarios      |
-| **Temps exécution**   | ~2s    | < 10s            |
-| **Flaky tests**       | 0%     | < 5%             |
-| **CI/CD**             | ❌     | ✅               |
-
-### Conclusion
-
-Le projet FrisTrack démontre une **approche mature du testing** sur la partie backend, avec des tests unitaires bien conçus et une bonne couverture des cas limites. Cependant, pour atteindre un niveau production-ready, il est crucial de :
-
-1. **Compléter le coverage API** (routes manquantes)
-2. **Implémenter tests frontend** (composants critiques)
-3. **Automatiser via CI/CD** (GitHub Actions)
-4. **Ajouter E2E** pour validation complète
-
-L'investissement dans les tests garantira la **maintenabilité** et la **fiabilité** du projet à long terme, facilitant les évolutions futures et réduisant les bugs en production.
