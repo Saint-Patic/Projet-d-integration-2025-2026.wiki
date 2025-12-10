@@ -198,12 +198,6 @@ GET /api/matches/user/:userId
    └─ JOIN match_frisbee
 ```
 
-**Complexité testée** :
-
-- Requête multi-tables (5 tables)
-- Performance sur données volumineuses
-- Gestion équipes home/away
-
 #### Configuration environnement d'intégration
 
 ```javascript
@@ -219,18 +213,7 @@ afterAll(async () => {
 });
 ```
 
-**Recommandations futures** :
-
-- Utiliser une DB de test séparée
-- Docker Compose pour isolation
-- Seeds de données automatisés
-- Rollback après chaque test
-
 ### C. Tests End-to-End (E2E)
-
-#### État actuel : Non implémenté
-
-**Framework recommandé** : Detox (React Native) ou Appium
 
 #### Scénarios E2E prioritaires
 
@@ -332,114 +315,6 @@ describe("Login Flow", () => {
 #### Tests matériels (Capteurs GPS/Accélération)
 
 **État** : En phase de réflexion (voir Intégration.md - Électronique)
-
-##### Scénarios de test prévus
-
-###### 1. Précision GPS terrain
-
-**Objectif** : Valider la délimitation du terrain
-
-```
-[Setup]
-- 4 balises GPS aux coins du terrain
-- Application mobile avec localisation activée
-- Terrain standard Ultimate (100m × 37m)
-
-[Test]
-1. Placer joueur coin Top-Left
-2. Enregistrer coordonnées GPS (corner_tl)
-3. Répéter pour TR, BL, BR
-4. Vérifier précision < 2m par rapport aux vraies dimensions
-
-[Critères de succès]
-✓ Erreur moyenne < 2m
-✓ Détection dans/hors terrain fonctionnelle
-✓ Temps de détection < 1s
-```
-
-###### 2. Tracking vitesse joueur
-
-**Objectif** : Mesurer vitesse max et moyenne
-
-```
-[Setup]
-- Capteur GPS sur chaussure/cheville
-- Fréquence échantillonnage : 10 Hz
-- Parcours de test : sprint 40m
-
-[Test]
-1. Joueur effectue sprint maximal
-2. Enregistrement position toutes les 100ms
-3. Calcul vitesse instantanée
-4. Identification pic de vitesse
-
-[Critères de succès]
-✓ Vitesse max détectée cohérente (20-30 km/h)
-✓ Courbe vitesse lisse (pas de sauts > 5 km/h)
-✓ Latence enregistrement < 200ms
-```
-
-###### 3. Détection saut (accéléromètre)
-
-**Objectif** : Mesurer hauteur de saut
-
-```
-[Setup]
-- Accéléromètre 3 axes (fréquence 100 Hz)
-- Calibration au sol (z = 0)
-
-[Test]
-1. Joueur effectue saut vertical maximal
-2. Mesure accélération axe Z
-3. Calcul hauteur via double intégration
-4. Comparaison avec mesure laser
-
-[Critères de succès]
-✓ Écart < 5cm vs mesure laser
-✓ Détection décollage/atterrissage
-✓ Pas de faux positifs (course)
-```
-
-###### 4. Résistance environnementale
-
-**Tests à réaliser** :
-
-| Condition       | Test                    | Critère                     |
-| --------------- | ----------------------- | --------------------------- |
-| **Pluie**       | 30min sous pluie légère | Étanchéité IP65+            |
-| **Chocs**       | 10 chutes de 1m         | Fonctionnement après impact |
-| **Température** | -5°C à +40°C            | Précision maintenue         |
-| **Batterie**    | Match de 2h             | Autonomie suffisante        |
-
-#### Tests d'intégration matériel-logiciel
-
-##### 1. Synchronisation données
-
-```
-[Scénario]
-Capteur → Bluetooth → Smartphone → API → DB
-
-[Points de test]
-- Latence BLE < 50ms
-- Perte de paquets < 1%
-- Stockage local si déconnexion
-- Upload automatique après reconnexion
-```
-
-##### 2. Calibration terrain
-
-```
-[Protocole]
-1. Coach définit 4 coins via app mobile
-2. Validation coordonnées GPS
-3. Enregistrement dans DB (table field)
-4. Vérification délimitation en temps réel
-
-[Validation]
-✓ Détection IN/OUT terrain
-✓ Calcul distances parcourues précises
-✓ Génération heatmap positionnement
-```
 
 ### E. Bilan - Stratégie de test FrisTrack
 
