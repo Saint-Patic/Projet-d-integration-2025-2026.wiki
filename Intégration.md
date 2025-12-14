@@ -13,6 +13,10 @@ Grâce à des capteurs sur les joueurs, si possible, au niveau du pied de ce der
 - temps de course
 - ...
 
+## Changement
+
+L'idée des capteurs sur les jouers sont remplacés par des gsm. Nous utiliserons un buzzer pour annoncer la fin du match après que le temps soit écouler ou l'une des équipe atteint les 13 points
+
 # Sécurité
 
 - Utilisation de `Argon2id` pour le hachage de mots de passe.
