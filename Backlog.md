@@ -21,4 +21,4 @@
 
 # C. Liste ordonnée par ordre de priorité de toutes les _User Stories_ imaginées
 
-[Lien vers notre github project](https://github.com/users/Saint-Patic/projects/3)
+[Lien vers notre github project](https://github.com/users/Saint-Patic/projects/3/views/2?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=225210209)
