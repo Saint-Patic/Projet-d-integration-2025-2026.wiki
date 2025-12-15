@@ -65,7 +65,7 @@ Ce sprint était orienté vers l’ajout de fonctionnalités sur GitHub, l'amél
 
 \*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
 
-Les principaux points de discussion ont concerné l'ajout de certains fonctions liées à GitHub (comme SonarCloud) et compléter le wiki et l'excel.
+Les principaux points de discussion ont concerné l'ajout de certains fonctions liées à GitHub (dont SonarCloud et Trivy) et compléter le wiki et l'excel.
 
 ## Sprint 4 - Répartition du travail (du 13/11/2025 au 26/11/2025)
 
