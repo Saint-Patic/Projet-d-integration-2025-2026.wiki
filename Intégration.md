@@ -23,6 +23,12 @@ L'idée des capteurs sur les jouers sont remplacés par des gsm. Nous utiliseron
 - Utilisation des recommandations `OWASP` pour la création de mots de passe.
 - Utilisation d'utilisateurs avec moins de droits pour se connecter à la base de données et interdiction de se connecter au root à distance ou avec un mot de passe. Nous forçons la connexion par clé `ssh`.
 
+
+# Administration Système
+
+- Mise en place d'un serveur pour héberger l'application backend et la base de données.
+
+
 # Développement Web
 
 ## Stack
