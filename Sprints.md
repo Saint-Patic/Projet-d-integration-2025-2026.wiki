@@ -46,6 +46,43 @@ On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
    Nombre de tâches terminées : 8
    Vélocité : +35
 
+## Sprint 2 - Répartition du travail (du 09/10/2025 au 22/10/2025)
+
+Ce sprint avait pour objectif principal de poser les bases fonctionnelles de l’application et de commencer à relier les différentes entités entre elles.
+
+\*\*\* liste des US choisies, total de point (ou heures)
+
+Voici la liste des US concernées par ce sprint :
+
+
+\*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+Nous avons réutilisé le Planning Poker afin d’estimer les US. Les discussions ont été plus fluides que lors du Sprint 1 car l’équipe avait déjà une première expérience de la méthode. Des réunions sont mis place (sur discord) afin de mettre des points en commun ou poser des questions afin de réaliser les tâches du Sprint 2.
+
+## Sprint 3 - Répartition du travail (du 23/10/2025 au 12/11/2025)
+
+Ce sprint était orienté vers l’ajout de fonctionnalités sur GitHub, l'amélioration de la visibilité de l'application, ainsi que la complétion des documentations.
+
+\*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+Les principaux points de discussion ont concerné l'ajout de certains fonctions liées à GitHub (comme SonarCloud) et compléter le wiki et l'excel.
+
+## Sprint 4 - Répartition du travail (du 13/11/2025 au 26/11/2025)
+
+Ce sprint était centré sur la fonctionnalité de localisation, fortement attendue par le client, ainsi que sur la sécurité du code mais aussi de l'application.
+
+\*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+Ce sprint se centre sur la localisation mais aussi sur la sécurité du code et de l'application. Suite à la visite Odoo, le groupe a eu une discussion sur l'authentification du mot de passe et finalement décide de le changer.
+
+## Sprint5  - Répartition du travail (du 27/11/2025 au 10/12/2025)
+
+L’objectif de ce sprint était de stabiliser l’application, corriger les problèmes identifiés lors des tests et ajout electro dans le projet.
+
+\*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+
+Pour ce Sprint, le groupe a discuté pour l'intégration d'électronique dans le projet. L'équipe se concentre plus sur la correction des erreurs et l'amélioration des fonctionnalités dans le projet.
+
 # B. Daily Scrum Meeting (+responsable) :
 
 \*\*\*Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
