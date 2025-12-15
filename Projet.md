@@ -1,126 +1,91 @@
-# A. Description textuelle complète permettant de BIEN comprendre l'objectif du projet
+# A. Description textuelle complète permettant de bien comprendre l’objectif du projet
 
-## Vue d'ensemble du projet
+## Vue d’ensemble du projet
 
-Notre projet vise à développer une solution complète d'analyse et de visualisation des données de performance pour ```l'Ultimate frisbee```. Il s'agit d'un système innovant qui combine la collecte de données en temps réel sur le terrain avec une plateforme web d'analyse avancée.
+Notre projet consiste à développer une **application mobile dédiée à la gestion et à l’organisation des équipes d’Ultimate Frisbee**. L’objectif principal est de proposer une plateforme centralisée permettant aux joueurs et aux coachs de gérer simplement les équipes, les membres et les matchs planifiés. Le projet se concentre avant tout sur l’aspect organisationnel et collaboratif, afin de faciliter la communication et le suivi des événements importants liés à la vie d’une équipe.
 
-## Collecte des données
+L’application vise un public large, allant des équipes amateurs aux équipes scolaires ou semi‑professionnelles, en proposant une solution accessible, simple d’utilisation et adaptée aux besoins spécifiques de l’Ultimate Frisbee.
 
-Le système de collecte repose sur une infrastructure technologique composée de :
+## Fonctionnement général de l’application
 
-- **Puces électroniques portées par les joueurs** : Chaque joueur sera équipé d'une puce permettant de ```tracker``` sa position, sa vitesse, ses déplacements et autres métriques de performance en temps réel
-- **Réseau de capteurs GPS** : Quatre capteurs stratégiquement placés aux quatre coins du terrain formeront un système de triangulation précis pour localiser les joueurs et leurs mouvements avec une haute précision
+L’application repose sur un système de comptes utilisateurs permettant à chaque membre de disposer d’un espace personnel. Selon son rôle (joueur ou coach), l’utilisateur aura accès à différentes fonctionnalités.
 
-## Données collectées
+### Gestion des comptes utilisateurs
 
-Le système capturera diverses métriques de performance incluant :
+* Création de compte via un formulaire d’inscription sécurisé
+* Connexion/déconnexion à l’application
+* Accès à un espace personnel
 
-- Position GPS précise de chaque joueur en temps réel
-- Vitesse instantanée et vitesse moyenne
-- Distance parcourue totale et par segment de jeu
-- Accélérations et décélérations
-- Zones de couverture du terrain
-- Patterns de déplacement et trajectoires
+Chaque utilisateur peut consulter les informations qui le concernent, notamment les équipes auxquelles il appartient et les matchs associés.
 
-## Plateforme web d'analyse
+## Gestion des équipes
 
-Les données collectées alimenteront une application web complète offrant :
+L’application permet une gestion claire et structurée des équipes d’Ultimate Frisbee :
 
-### Fonctionnalités de _review_ de match
+* **Visualisation des équipes** : un utilisateur peut voir la liste des équipes auxquelles il appartient
+* **Détails d’une équipe** : consultation des membres, du coach et des informations générales de l’équipe
+* **Rôle du coach** : le coach dispose de droits supplémentaires pour organiser et planifier les événements de l’équipe
 
-- **Visualisation temporelle** : Replay animé des matchs avec positionnement des joueurs en 2D (vue du dessus)
-- **Moments clés** : Identification et analyse des actions décisives
-- **Cartes de chaleur** : Zones d'activité et de couverture des joueurs
+## Gestion et planification des matchs
 
-### Gestion d'équipes
+Une fonctionnalité centrale de l’application est la **planification des matchs** :
 
-- **Profils joueurs** : Base de données complète des joueurs avec historique des performances
-- **Composition d'équipe** : Outils de création et gestion des équipes
+* Création de matchs par les coachs
+* Ajout de dates importantes (matchs amicaux, compétitions,...)
+* Consultation de la liste des matchs à venir
+* Affichage des informations clés (équipe concernée, score final, lieu, date)
 
-### Analyse comparative et statistiques
-
-- **Tableaux de bord personnalisés** : Métriques clés par joueur, équipe et match
-- **Comparaisons inter-joueurs** : Analyse comparative des performances individuelles
-- **Évolution temporelle** : Suivi des progrès et tendances sur la durée
+Cette fonctionnalité permet aux coachs de partager facilement les dates importantes avec tous les membres de l’équipe et d’améliorer la communication interne.
+Et également de garder une trace des performances de l’équipe au fil du temps.
 
 ## Objectif final
 
-Ce projet a pour but de changer l'approche analytique de l'ultimate frisbee en fournissant aux entraîneurs, joueurs et analystes des outils professionnels à un prix plus bas que ceux existant dans le domaine du sport. La solution permettra une amélioration des performances individuelles et collectives grâce à aux données précises et accessibles obtenues.
+L’objectif final du projet est de fournir une **application mobile simple et efficace** pour centraliser les informations essentielles liées aux équipes d’Ultimate Frisbee. En facilitant la gestion des équipes et la planification des matchs, la plateforme améliore l’organisation globale et réduit les problèmes de communication, tout en restant accessible à des structures disposant de moyens limités. L’application vise à terme de permettre de tracker la position des joueurs en temps réel durant les matchs, offrant ainsi une analyse plus approfondie des performances individuelles et collectives.
 
-# A (suite). Maquettes ou schémas en support
+---
 
-Ecran de base :
+# B. Objectif et valeur ajoutée du projet
 
-<img src="https://github.com/user-attachments/assets/0c1eec14-9867-473e-bd51-013629e46b0d" width="350">
+## Contexte et solutions existantes
 
-Vue équipes (coach) et en mode gestion :
+Aujourd’hui, de nombreuses applications sportives existent, mais elles sont souvent orientées vers l’analyse de performance, les statistiques avancées ou l’utilisation de matériel spécifique. Ces solutions sont parfois complexes, coûteuses et peu adaptées aux besoins organisationnels des équipes amateurs.
 
-<img src="https://github.com/user-attachments/assets/42af8503-5f51-476a-8225-671291bfff06" width="350">
+Dans le domaine de l’Ultimate Frisbee, certaines applications proposent des statistiques de match ou de suivi de score, mais peu d’outils se concentrent sur la **gestion quotidienne des équipes et la planification des événements**.
 
-<img src="https://github.com/user-attachments/assets/6b5de9b5-1f52-4702-b5ba-df096424f18e" width="350">
+## Valeur ajoutée de notre projet
 
-Aperçu d’une équipe (coach) :
+Notre projet se distingue par une approche centrée sur la simplicité et l’accessibilité :
 
-<img src="https://github.com/user-attachments/assets/fea3ec4a-08e7-4fea-85a3-0950e56fcffa" width="350">
+* Centralisation des équipes, des membres et des matchs dans une seule application
+* Outil pensé pour les coachs afin de partager facilement les dates importantes
+* Accès rapide à l’information pour les joueurs
+* Solution web accessible sans matériel spécifique
 
-Aperçu d’un joueur (coach) :
+L’application répond ainsi à un besoin concret d’organisation et de communication, souvent négligé par les solutions existantes.
 
-<img src="https://github.com/user-attachments/assets/a4566219-fb48-438e-abb3-a9deb2a710d3" width="350">
+---
 
-# B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
+# C. Liste des contraintes
 
-Suite à plusieurs recherches, l'utilisation des outils pour le sport est très récurent de nos jours. La suivi des positions, l'activité cardiaque, les statistiques (comme l'équilibre, la hauteur de saut, contact avec le sol, etc), les préventions de blessures, l'utilisation de caméra avec plusieurs angles et l'IA. Surtout les sports connus comme le football, le basketball, le rugby, la course, le cyclysme, etc. µ
+## Contraintes financières
 
-Mais aussi pour les entrainements. Bien sûre, même dans le frisbee, il y a des applications comme "Statto: Ultimate Frisbee Stats" pour montrer les statistiques(nombres de passes, de bloc,etc), "Ultiapps Frisbee Stat Tracker" qui sert aussi à montrer des statistiques mais aussi la localisation d'où le disque à été attraper et un petit review du match(leurs scores).
+Le projet étant réalisé dans un cadre étudiant, le budget est limité. Les choix technologiques doivent donc privilégier des solutions gratuites ou open‑source, tout en garantissant la fiabilité et la sécurité de l’application.
 
-## Les outils actuels
+## Contraintes techniques
 
-Les outils actuels nous donnes déjà beaucoup de fonctionnalité :
+* Application mobile
+* Gestion sécurisée de l’authentification et des sessions utilisateurs
+* Base de données pour stocker utilisateurs, équipes et matchs
+* Interface claire et responsive
 
-- Donner les statistiques de l'utilisateur.
-- Donner la localisation (position, distance parcouru, trajet,etc).
-- Donner l'état de la santé (suivi de sommeil, fréquence cardiaque,etc).
-- Review de plusieurs angles par des caméras après le match ou manuellenment.
-- Capteurs de mouvement.
+## Contraintes utilisateurs
 
-Mais l'un des plus grands inconvénients de ces fonctionnalités ou bien même de ces outils, c'est que c'est très coûteuse comme le GPS qui coûtent des centaines d'euros, les caméras aussi qui montent dans les milliers d'euros. Ceux qui fait que c'est souvent des grands club ou des équipes nationales qui peuvent les utiliser.
+* Application simple à prendre en main
+* Navigation intuitive
+* Informations lisibles et rapidement accessibles
 
-## Les différences par rapport à notre projet
+## Contraintes organisationnelles
 
-Le but de notre projet a pour but d'amener une meilleure accessibilitée aux utilisateurs comme les amateurs de sports, des semi-pros ou bien des équipes d'écoles. Mais aussi en fusionnant tout les fonctionnalités qui existe déjà tout en apportant des meilleurs expérience aux utilisateurs. Les reviews des matches sont généralement disponible après un match, les fonctionnalités sont pas tous réunis.
-
-Ceux que notre projet peut répondre à ces limites:
-
-- Avoir un systeme/application et des matériaux moins coûteuse mais plus efficace.
-- Faire un review directement lors du match.
-- Réunir les fonctionnalités pour facilité l'utilisateur.
-- Capter la vitesse, la localisation, les passes réussis pendant le match.
-- Choisir et voir les statistiques du joueur sélectionné.
-
-# C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
-
-## financières
-
-Nous restons des étudiants et nous voulons proposer un produit accessible au grand public. C'est pourquoi, nous devons faire attention à notre budget
-
-# Techniques terrain et matériel
-
-- Précision de localisation visée: ±0,5–1,5 m en extérieur; latence bout-en-bout < 1–2 s pour suivi quasi temps réel.
-- calibration rapide en début de séance.
-- portée radio couvrant un terrain complet (~100 × 37 m).
-- Autonomie: capteurs joueurs ≥ 2\*30 min; balises terrain ≥ 4–6 h; alertes et gestion de batterie.
-- Confort/sécurité joueur: fixation stable, masse réduite
-- coexistence Wi‑Fi/4G/5G
-
-# Données et logiciel
-
-- Volumétrie: dimensionner stockage (nb joueurs × Hz × durée); export CSV/JSON.
-- Sécurité/RGPD: consentement joueurs, droits d’accès (coach vs joueur), anonymisation, droit à l’oubli.
-- Compatibilité: application Android/iOS.
-- API/intégration: endpoints pour données de match; import listes joueurs/équipes.
-
-# Organisationnelles et financières
-
-- Coût: solution plus abordable que le marché
-- Planning: jalons courts alignés sur réunions (chaque semaine, le mercredi).
-- Documentation/formation
+* Respect du planning de développement
+* Travail en équipe avec répartition claire des tâches
+* Documentation du projet pour faciliter la maintenance et l’évolution future
