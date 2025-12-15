@@ -90,10 +90,12 @@ Les données proviennent de **capteurs** (mouvement, GPS, etc.) intégrés dans 
 | **GitHub** | Gestion du code et documentation | Plateforme collaborative avec gestion d’issues, wiki, actions CI/CD. | GitLab (plus complet mais plus lourd), Bitbucket. |
 | **Jest** | Tests unitaires backend / logique JS | Intégré à l’écosystème JS, simple à configurer. | Mocha + Chai, Vitest. |
 | **Postman** | Test d’API REST | Interface intuitive pour tester les routes Express. | Insomnia, Curl. |
+| **Cypress** | Test E2E | Interface intuitive pour tester les interactions utilisateur. | Selenium, Playwright. |
 
 **Sources :**  
 - [Jest Official](https://jestjs.io/)  
 - [Postman Docs](https://www.postman.com/)
+- [Cypress Docs](https://docs.cypress.io/)
 
 ---
 
