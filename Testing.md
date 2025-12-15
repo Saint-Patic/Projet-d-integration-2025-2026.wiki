@@ -315,3 +315,9 @@ describe("Login Flow", () => {
 #### Tests matériels (Capteurs GPS/Accélération)
 
 **État** : En phase de réflexion (voir Intégration.md - Électronique)
+
+## Antoine et Jiale
+
+### E. Tests unitaires avec Cypress
+
+-Utilisation de Cypress pour les tests (voir vidéos US perso)
