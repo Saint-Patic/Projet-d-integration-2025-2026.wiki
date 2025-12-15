@@ -16,8 +16,8 @@
 
 ## Idée du projet
 
-Notre projet consiste à récupérer des données de joueurs d'ultimate frisbee comme leur vitesse, leur position, ... afin de les afficher sur un site web. Le site web permettra de _review_ les matchs à partir des données des joueurs. En plus de revoir le match, il sera possible de gérer les équipes et de comparer les statistiques entre joueurs.
-Les données seront récupérées via des puces sur les joueurs et des capteurs placés dans les 4 coins du terrain avec des positions GPS.
+Notre projet a pour but de créer une application de suivi de performances pour les joueurs d'ultimate frisbee. Pour ce faire, nous voulons développer une application mobile qui permette de visualiser ses équipes et matchs planifiés, ainsi que, à terme, pouvoir consutler les statistiques de ses performances lors des matchs.
+Les données seront récupérées via des capteurs sur les joueurs, les limites du terrains seront initialisées via GPS, et les données seront analysées et présentées dans l'application de manière claire et intuitive dans le futur.
 
 # B. Lien vers le résumé des activités
 
