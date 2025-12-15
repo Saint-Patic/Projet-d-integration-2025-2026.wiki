@@ -318,9 +318,11 @@ describe("Login Flow", () => {
 
 ## Antoine et Jiale
 
-### E. Tests unitaires avec Cypress
-
 -Utilisation de Cypress pour les tests (voir vidéos US perso)
+
+Dans le cadre de ce projet, des tests de bout en bout (End-To-End) ont été mis en place à l’aide de l’outil Cypress afin de valider le bon fonctionnement de l’interface utilisateur sur un cas d’usage spécifique. Le scénario testé concerne la fonctionnalité de zoom sur une photo de profil, qui représente une interaction utilisateur critique du point de vue de l’expérience utilisateur. Ces tests E2E permettent de simuler le comportement réel d’un utilisateur en automatisant les actions de navigation, de clic et de vérification visuelle directement dans le navigateur. Le test vérifie que l’action de zoom est bien déclenchée lorsque l’utilisateur interagit avec la photo de profil, que l’élément agrandi s’affiche correctement à l’écran et que l’interface reste fonctionnelle après cette interaction (absence d’erreurs, affichage cohérent, possibilité de fermeture ou de retour à l’état initial). L’utilisation de Cypress a permis d’assurer la fiabilité de cette fonctionnalité dans un environnement proche des conditions réelles d’utilisation, tout en facilitant la détection de régressions lors des évolutions futures de l’interface. Ces tests contribuent ainsi à améliorer la qualité globale de l’application et à garantir une expérience utilisateur stable et conforme aux attentes.
+
+Voici les fichiers de test : [dossier test](https://github.com/Saint-Patic/Projet-d-integration-2025-2026/tree/US_perso_ZosiscoIV/cypress/e2e)
 
 ## Alexis
 
