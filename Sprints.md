@@ -50,11 +50,6 @@ On a utilisé le Planning Poker et on compte l'utiliser pour les futurs sprints.
 
 Ce sprint avait pour objectif principal de poser les bases fonctionnelles de l’application et de commencer à relier les différentes entités entre elles.
 
-\*\*\* liste des US choisies, total de point (ou heures)
-
-Voici la liste des US concernées par ce sprint :
-
-
 \*\*\*lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
 
 Nous avons réutilisé le Planning Poker afin d’estimer les US. Les discussions ont été plus fluides que lors du Sprint 1 car l’équipe avait déjà une première expérience de la méthode. Des réunions sont mis place (sur discord) afin de mettre des points en commun ou poser des questions afin de réaliser les tâches du Sprint 2.
