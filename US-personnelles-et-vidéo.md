@@ -2,7 +2,7 @@
 
 # Alexis Demarcq
 
-[**LT01 - Choix et affichage du terrain et C04 - Récupération localisation joueur via téléphone**](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/Vid%C3%A9os-US-perso/[US_perso_Alexis.mov](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/Vid%C3%A9os-US-perso/US_perso_Alexis.mov?csf=1&web=1&e=ZowfCk)?csf=1&web=1&e=ZowfCk)
+[**LT01 - Choix et affichage du terrain et C04 - Récupération localisation joueur via téléphone**](https://ephec.sharepoint.com/sites/2025T3042Projetdintgration2-G06-Naomi/_layouts/15/stream.aspx?id=%2Fsites%2F2025T3042Projetdintgration2-G06-Naomi%2FDocuments+partages%2FG06-FrisTrack+%28Frisbee%29%2FVidéos-US-perso%2FUS_perso_Alexis.mov&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.a230b40d-dbfb-4178-86fe-89d17f26f0b1&startedResponseCatch=true)
 
 # Antoine Bontems
 
