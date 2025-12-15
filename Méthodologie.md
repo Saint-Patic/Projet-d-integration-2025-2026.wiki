@@ -26,8 +26,8 @@ Nous travaillons avec ```Github``` et principalement ```Vscode``` pour coder. Ch
 
 ## C. Comment votre git est-il utilisé ?
 
-Notre ```git``` est utilisé pour pouvoir travailler sur un même code mais des parties différentes sans avoir de conflit grâce au système de branche. Pour chaque ```US```, une branche est créée.
+Notre ```git``` est utilisé pour pouvoir travailler sur un même code mais des parties différentes sans avoir de conflit grâce au système de branche. Pour chaque ```US```, une branche est créée. Quand l'```US``` est terminée, un ```pull request``` est fait pour que les autres membres du groupe puissent vérifier le code avant de le ```merge``` dans la branche principale.
 
 ## D. Comment sont prévus à l'avance les échanges dans le groupe, quels sont les rythmes des réunions et des discussions ?
 
-On se tient souvent au courant sur ```discord``` pour poser certaines questions ou prévenir de changements. Nous n'avons pas de réunion fixe, mais s'il y a quelqu'un qui rencontre un problème dans le code, certains se réunissent dans un salon ```discord``` pour discuter et régler le problème.
+On se tient souvent au courant sur ```discord``` pour poser certaines questions ou prévenir de changements. Nous n'avons pas de réunion fixe, mais s'il y a quelqu'un qui rencontre un problème dans le code, nous nous réunissons dans un salon ```discord``` pour discuter et régler le problème.
