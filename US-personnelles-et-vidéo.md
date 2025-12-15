@@ -4,7 +4,7 @@
 
 # Antoine Bontems
 
-[**PP02 - Pouvoir cliquer sur une pp et zoomer**](<https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G06-Naomi/Documents%20partages/G06-FrisTrack%20(Frisbee)/Vid%C3%A9os-US-perso/US_perso.mp4?csf=1&web=1&e=7mt6Nl>)
+[**PP02 - Pouvoir cliquer sur une pp et zoomer**](https://ephec.sharepoint.com/sites/2025T3042Projetdintgration2-G06-Naomi/_layouts/15/stream.aspx?id=%2Fsites%2F2025T3042Projetdintgration2-G06-Naomi%2FDocuments+partages%2FG06-FrisTrack+%28Frisbee%29%2FVid%C3%A9os-US-perso%2FUS_perso_antoine.mp4&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.216c51a4-26be-4996-b09d-307ce0739ff7&startedResponseCatch=true)
 
 # Cyril Lamand
 
