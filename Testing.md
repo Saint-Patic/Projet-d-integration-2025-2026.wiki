@@ -495,6 +495,213 @@ const testCorners = {
 // Dimensions approximatives: ~111m x ~71m
 ```
 
----
 
-Tu veux que j'ajoute des informations supplémentaires ou que je reformate pour ton wiki ?
+## Cyril
+### Tests des routes Matches API
+
+Ce fichier de tests valide le bon fonctionnement des routes /api/matches d’une API Express, en utilisant Jest et Supertest.
+Il couvre les scénarios normaux, les cas limites, les erreurs et des scénarios complets de match.
+
+#### Stack & outils utilisés
+
+- Jest → Framework de tests
+
+- Supertest → Tests HTTP sur Express
+
+- Express → Serveur API
+
+- Mock MySQL Pool → Simulation de la base de données
+
+- Mock Middleware Auth → Simulation d’un utilisateur authentifié
+
+#### Mise en place générale
+**Mock de la base de données**
+
+```
+jest.mock("../pool", () => ({
+    getConnection: jest.fn(),
+}));
+```
+
+
+
+Permet de simuler une connexion MySQL sans toucher à une vraie base.
+
+
+**Mock du middleware d’authentification**
+
+```
+jest.mock("../middleware/auth", () => {(req, res, next) => 
+  req.user = { userId: 1, email:
+  "test@example.com" };
+  next();
+});
+```
+
+
+Toutes les requêtes sont considérées comme authentifiées.
+
+**Initialisation de l’application**
+
+```
+const app = express();
+
+app.use(express.json());
+
+app.use("/api/matches", matchesRouter);
+```
+
+L’API est montée uniquement pour les tests.
+
+#### Gestion des mocks
+##### beforeEach
+
+- Création d’une connexion mockée
+
+- Réinitialisation des mocks
+
+- Simulation de ```pool.getConnection()```
+
+##### afterEach
+
+- Nettoyage des appels Jest
+
+#### GET /api/matches
+##### Cas testés
+
+- Récupération de tous les matchs
+- Aucun match existant
+- Erreur base de données
+
+##### Comportements validés
+
+Appel de la procédure SQL :
+
+```CALL get_all_matches()```
+
+
+- Retourne :
+
+    - un tableau de matchs
+
+    - un tableau vide si aucun match
+
+    - ```{ error: "db error" }``` en cas d’erreur
+
+#### GET /api/matches/user/:userId
+##### Cas testés
+
+- Matchs d’un utilisateur
+- Utilisateur sans matchs
+- userId invalide
+- Erreur base de données
+- Réponse null de la DB
+
+##### Règles validées
+
+- userId doit être numérique
+
+- Retourne toujours un tableau
+
+- SQL utilisé :
+
+```CALL get_matches_by_user(?)```
+
+#### GET /api/matches/:id
+##### Cas testés
+
+- Match existant
+- Match inexistant
+- Résultat null
+- Erreur DB
+
+##### Résultats attendus
+|Situation|Code|
+|---|---|
+|Match trouvé|200|
+|Match introuvable|404|
+|Erreur DB|500|
+
+## PUT /api/matches/:matchId/:teamId/score
+
+Cette route permet **d’ajuster le score d’une équipe** (incrément ou décrément).
+
+#### Équipe 1 – Incrémentation
+##### Teste tous les scores possibles
+
+- De 0 → 13
+
+- Chaque incrément est testé individuellement
+
+- Vérifie :
+
+```CALL update_score(score, matchId, teamId)```
+
+#### Équipe 1 – Décrémentation
+
+- Correction de score
+
+- Cas testés :
+
+13 --> 12
+
+5 --> 4
+
+1 --> 0
+
+Le score ne peut jamais être négatif.
+
+#### Équipe 2 – Incrémentation
+
+- *Exactement les mêmes tests que l’équipe 1*
+
+- Score final gagnant : 13
+
+#### Équipe 2 – Décrémentation
+
+- Vérifie les corrections de score
+
+- Cas limites inclus
+
+#### Validations & erreurs
+##### Cas invalides rejetés
+|Cas|Code|
+|---|---|
+|matchId invalide|	400|
+|teamId invalide|	400|
+|score manquant|	400|
+|score non numérique|	400|
+### Cas métier
+
+|Situation|Code|
+|---|---|
+|Match inexistant|404|
+|Match terminé (finished)|403|
+|Score valide = 0|accepté|
+
+##### Gestion des erreurs techniques
+
+- Erreur de connexion DB --> 500
+
+- Erreur ```update_score``` --> 500
+
+#### Scénarios completé  de match
+
+Ces tests simulent **un vrai déroulement de match.**
+
+##### Scénarios couverts
+
+- Alternance des scores
+- Victoire 13-11
+- Victoire 13-10
+- Victoire serrée 13-12
+- Progression point par point
+- Correction de score
+
+##### Ce que cette suite de tests garantit
+
+- Toutes les routes fonctionnent
+- La logique métier est respectée
+- Les scores restent cohérents
+- Les erreurs sont bien gérées
+- Le système est robuste face aux cas limites
