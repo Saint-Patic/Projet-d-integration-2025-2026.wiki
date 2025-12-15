@@ -321,3 +321,178 @@ describe("Login Flow", () => {
 ### E. Tests unitaires avec Cypress
 
 -Utilisation de Cypress pour les tests (voir vidéos US perso)
+
+## Alexis
+
+Read [](file:///c%3A/Users/alexi/OneDrive%20-%20EPHEC%20asbl/BAC3/Projet_Integration/Projet-d-integration-2025-2026/server/__tests__/fields.integration.test.js)
+
+Voici l'explication détaillée des tests présents dans les deux fichiers :
+
+---
+
+# Explication des Tests - Gestion des Terrains
+
+## Vue d'ensemble
+
+Il existe **deux fichiers de tests** avec des approches différentes :
+
+| Fichier | Type | Base de données | Objectif |
+|---------|------|-----------------|----------|
+| `fields.test.js` | Tests unitaires | **Mockée** (simulée) | Tester la logique des routes isolément |
+| fields.integration.test.js | Tests d'intégration | **Réelle** | Tester le flux complet avec la vraie DB |
+
+---
+
+## 1. `fields.test.js` - Tests Unitaires (16 tests)
+
+### Principe
+Ces tests utilisent des **mocks** (simulations) pour remplacer la base de données. Ils ne touchent jamais la vraie DB.
+
+```javascript
+// La DB est simulée
+jest.mock("../pool", () => ({
+  getConnection: jest.fn(),
+}));
+
+// On contrôle les réponses
+mockConnection.query.mockResolvedValue({ insertId: 1, affectedRows: 1 });
+```
+
+### Tests de Création (5 tests)
+
+| Test | Description | Ce qui est vérifié |
+|------|-------------|-------------------|
+| ✅ Création réussie | Envoyer nom + 4 coins GPS | Réponse 201, `field_name` retourné, bons paramètres SQL |
+| ❌ Nom manquant | Envoyer uniquement les coins | Erreur 400 `"Missing name or corners"` |
+| ❌ Coins manquants | Envoyer uniquement le nom | Erreur 400 `"Missing name or corners"` |
+| ❌ Coin incomplet | Envoyer 3 coins sur 4 (br manquant) | Erreur 400 `"Missing name or corners"` |
+| ✅ Apparition dans liste | Vérifier GET après création | Le terrain est dans la réponse avec bonnes coordonnées |
+
+### Tests de Suppression (4 tests)
+
+| Test | Description | Ce qui est vérifié |
+|------|-------------|-------------------|
+| ✅ Suppression par nom | `DELETE /api/fields/:name` | Réponse 200, message contient "deleted" |
+| ✅ Route compatibilité | `DELETE /api/fields/name/:name` | Même comportement (ancienne route) |
+| ❌ Terrain inexistant | Supprimer un terrain qui n'existe pas | Erreur 404 `"not found"` |
+| ✅ Disparition de la liste | Vérifier GET après suppression | Le terrain n'est plus dans la liste |
+
+### Tests d'Affichage (4 tests)
+
+| Test | Description | Ce qui est vérifié |
+|------|-------------|-------------------|
+| ✅ Structure des coins | Charger un terrain | 4 coins (tl, tr, bl, br) avec `coords.latitude` et `coords.longitude` |
+| ✅ Proportions correctes | Calculer les dimensions | Ratio hauteur/largeur proche de 2.7 (100m × 37m) |
+| ✅ Types numériques | Coordonnées venant de la DB | `latitude` et `longitude` sont des `number`, pas des strings |
+| ✅ Propriétés complètes | Toutes les infos nécessaires | `id`, `name`, `created_at`, `corners` présents |
+
+### Tests de Gestion d'Erreurs (3 tests)
+
+| Test | Description | Ce qui est vérifié |
+|------|-------------|-------------------|
+| ❌ Erreur DB création | Simuler panne DB sur POST | Réponse 500 `"db error"` |
+| ❌ Erreur DB lecture | Simuler panne DB sur GET | Réponse 500 `"db error"` |
+| ❌ Erreur DB suppression | Simuler panne DB sur DELETE | Réponse 500 `"db error"` |
+
+---
+
+## 2. fields.integration.test.js - Tests d'Intégration (7 tests)
+
+### Principe
+Ces tests utilisent la **vraie base de données**. Ils créent réellement un terrain, le lisent, puis le suppriment.
+
+```javascript
+// Connexion réelle à la DB
+const pool = require("../pool");
+require("dotenv").config();
+
+// Nom unique pour chaque exécution
+const TEST_FIELD_NAME = `TEST_TERRAIN_${Date.now()}`;
+```
+
+### Cycle de vie des tests
+
+```
+beforeAll() → Vérifie connexion DB
+    ↓
+Test 1 → Crée le terrain en DB
+    ↓
+Test 3 → Vérifie la structure du terrain
+    ↓
+Test 2 → Supprime le terrain de la DB
+    ↓
+afterAll() → Nettoie si erreur + ferme connexion
+```
+
+### Tests de Création (2 tests)
+
+| Test | Ce qui se passe réellement |
+|------|---------------------------|
+| Création en DB | `POST /api/fields` → Appelle `CALL add_field(...)` → Insère en DB |
+| Vérification présence | `GET /api/fields` → Le terrain est vraiment dans la table |
+
+### Tests d'Affichage (2 tests)
+
+| Test | Ce qui est vérifié |
+|------|-------------------|
+| Structure des coins | Les 4 coins ont des coordonnées numériques |
+| Dimensions cohérentes | Calcul en mètres, dimensions > 0 |
+
+### Tests de Suppression (3 tests)
+
+| Test | Ce qui se passe réellement |
+|------|---------------------------|
+| Suppression en DB | `DELETE /api/fields/:name` → Appelle `CALL delete_field(...)` |
+| Vérification absence | `GET /api/fields` → Le terrain n'est plus en DB |
+| Double suppression | Re-supprimer → Erreur 404 (n'existe plus) |
+
+---
+
+## Comparaison des deux approches
+
+| Aspect | Tests Unitaires (`fields.test.js`) | Tests Intégration (fields.integration.test.js) |
+|--------|-----------------------------------|-----------------------------------------------|
+| **Vitesse** | Très rapide (~1s) | Plus lent (~3-5s) |
+| **DB requise** | Non | Oui (serveur MariaDB actif) |
+| **Isolation** | Totale (mocks) | Aucune (vraie DB) |
+| **Fiabilité** | Teste la logique du code | Teste le système complet |
+| **Cas d'erreur** | Faciles à simuler | Difficiles à reproduire |
+| **Données de test** | Toujours les mêmes | Nettoyées après chaque run |
+
+---
+
+## Comment exécuter
+
+```bash
+# Tous les tests
+npm test
+
+# Tests unitaires uniquement
+npm test -- fields.test.js
+
+# Tests d'intégration uniquement (nécessite DB active)
+npm test -- fields.integration.test.js
+
+# Avec couverture de code
+npm test -- --coverage
+```
+
+---
+
+## Données de test utilisées
+
+```javascript
+// Coordonnées GPS près de Bruxelles (EPHEC)
+const testCorners = {
+  tl: { coords: { latitude: 50.8503, longitude: 4.3517 } },  // Haut-gauche
+  tr: { coords: { latitude: 50.8503, longitude: 4.3527 } },  // Haut-droite
+  bl: { coords: { latitude: 50.8493, longitude: 4.3517 } },  // Bas-gauche
+  br: { coords: { latitude: 50.8493, longitude: 4.3527 } },  // Bas-droite
+};
+
+// Dimensions approximatives: ~111m x ~71m
+```
+
+---
+
+Tu veux que j'ajoute des informations supplémentaires ou que je reformate pour ton wiki ?
