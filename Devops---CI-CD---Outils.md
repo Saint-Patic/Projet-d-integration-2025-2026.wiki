@@ -10,7 +10,7 @@ Notre pipeline CI/CD est configuré dans `.github/workflows/build.yml` et s'exé
 
 **SonarCloud** : Analyse de qualité du code (coverage, bugs, code smells)
 - Coverage actuel : 68%
-- Quality Gate : Passed ✅
+- Quality Gate : OK
 
 **Trivy** : Scan de sécurité (vulnérabilités npm, mauvaises configurations)
 - Résultats uploadés automatiquement dans GitHub Security
@@ -44,7 +44,7 @@ Notre pipeline CI/CD est configuré dans `.github/workflows/build.yml` et s'exé
 - **MariaDB** : Base de données locale
 
 **Déploiement :**
-- ⚠️ Manuel actuellement (git pull + pm2 restart)
+- Manuel actuellement (git pull + pm2 restart)
 - Pas de webhook GitHub configuré
 
 ---
