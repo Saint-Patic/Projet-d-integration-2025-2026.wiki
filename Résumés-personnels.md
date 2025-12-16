@@ -2,9 +2,19 @@
 
 # Wu Jiale
 
-Personnellement, j'ai bien apprécier de travailler sur ce projet, même si j'ai des compétences en moins par rapport aux autres membres de l'équipes. J'essaie quand même de m'impliquer, de trouver des points que je pourrais travailler, pour aider l'équipe et réduire la tâche de l'équipe. Même si je demande souvent des questions pour le travail, ce qui ma permis à apprendre mes erreurs et de progesser un peu grâce aux membres du groupe. 
+Personnellement, j'ai bien apprécier de travailler sur ce projet, même si j'ai des compétences en moins par rapport aux autres membres de l'équipes. J'essaie quand même de m'impliquer, de trouver des points que je pourrais travailler, pour aider l'équipe et réduire la tâche de l'équipe. Même si je demande souvent des questions pour le travail, ce qui ma permis à apprendre mes erreurs et de progesser un peu grâce aux membres du groupe.
 
-Lors des Sprint 3-4, j'ai eu un petit incident, sur Vscode et la gestion des branches de Git, certains fichiers sont supprimés lorsque je fais un changement de branche, j'ai du faire un appel à monsieur Debruille pour m'aider (Nathan et Antoine étaient aussi en train de m'aider pour résoudre le problème). 
+Lors des Sprint 3-4, j'ai eu un petit incident, sur Vscode et la gestion des branches de Git. Certains fichiers ont été supprimés lorsque j'ai fait un changement de branche. J'ai du faire un appel à monsieur Dubruille pour m'aider (Nathan et Antoine étaient aussi en train de m'aider pour résoudre le problème).
 Par la suite j'ai oublié de changé de branche, sans le vouloir, j'ai supprimé des fichiers de Nathan et heureusement qu'on a su récupérer ces fichiers.
 
-Se serait plus agréable de pouvoir travailler sur ce projet avec plus de temps. Car en plus de ce projet d'intégration, nous avions eu beaucoup d'autres projets durant ce quadrimestre, ce qui fait que parfois nos concentrations sont limité sur le projet. Un point qui a été dommage est que le projet pourrait être beaucoup plus améliorer.
+Ce serait plus agréable de pouvoir travailler sur ce projet avec plus de temps. Car en plus de ce projet d'intégration, nous avions eu beaucoup d'autres projets durant ce quadrimestre, ce qui fait que parfois nos concentrations sont limité sur le projet. Un point qui a été dommage est que le projet pourrait être beaucoup plus améliorer.
+
+# Lemaire Nathan
+
+Dans son ensemble, le projet fut amusant à réaliser malgré moult obstacles : conflits entre branches, soucis avec Git, nécessité d'être rigoureux sur la gestion de projet et adaptation au rythme de chacun.
+
+Concernant le rythme de chacun, certains membres du projet n'avaient jamais utilisé Expo/React Native ou n'avaient pas encore eu le cours de gestion de projet de Bac 2 Q2. En plus d'avancer sur le projet, il fallait donc qu'ils apprennent ces différents aspects. Je tiens à féliciter tous les membres de mon groupe pour ne pas avoir abandonné et avoir continué. Merci à M. Dubruille pour son implication dans ce projet qui n'est pas le sien et son aide, parfois très tardive.
+
+J'ai mis la rigueur dans les obstacles rencontrés car, en plus d'utiliser la base de la gestion de projet (GitHub : project, wiki ; Clockify), il fallait aussi compléter les fichiers Excel liés au cours, ce qui était redondant et nous faisait perdre du temps. Un autre point que je trouve dommage : on n'a pas eu beaucoup de retours sur nos wikis, et certains n'étaient pas très clairs (ex : `cela ne vent pas du rêve`).
+
+Comme points à améliorer, je pense qu'il faudrait préciser ce qui est considéré comme de l'intégration, car nous dire un sprint avant la fin que nous n'avons pas d'intégration et que, pour ça, on peut déjà se préparer à une seconde session n'est pas très encourageant. Concernant la redondance entre les excels et github, je pense qu'une centralisation dans github serait plus simple pour les profs et les étudiants. Cela permettrait de ne pas écrire la même chose à différents endroits et de ne pas naviguer entre plusieurs endroits pour tout trouver alors que github permet déjà d'indiquer qui a fait quelles tâches, pendant combien de temps et quand (pour ne citer qu'un exemple). Le clockify est toujours utilie car il faut un chronomètre pour compléter le github.
