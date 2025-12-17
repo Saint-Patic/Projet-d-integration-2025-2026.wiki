@@ -13,7 +13,7 @@ Ce serait plus agréable de pouvoir travailler sur ce projet avec plus de temps.
 
 Dans son ensemble, le projet fut amusant à réaliser malgré moult obstacles : conflits entre branches, soucis avec Git, nécessité d'être rigoureux sur la gestion de projet et adaptation au rythme de chacun.
 
-Concernant le rythme de chacun, certains membres du projet n'avaient jamais utilisé Expo/React Native ou n'avaient pas encore eu le cours de gestion de projet de Bac 2 Q2. En plus d'avancer sur le projet, il fallait donc qu'ils apprennent ces différents aspects. Je tiens à féliciter tous les membres de mon groupe pour ne pas avoir abandonné et avoir continué. Merci à M. Dubruille pour son implication dans ce projet qui n'est pas le sien et son aide, parfois très tardive.
+Concernant le rythme de chacun, certains membres du projet n'avaient jamais utilisé Expo/React Native ou n'avaient pas encore eu le cours de gestion de projet de Bac 2 Q2. En plus d'avancer sur le projet, il fallait donc qu'ils apprennent ces différents aspects. Je tiens à féliciter tous les membres de mon groupe pour ne pas avoir abandonné et s'être accroché jusqu'au bout. Merci à M. Dubruille pour son implication dans ce projet qui n'est pas le sien et son aide, parfois très tardive.
 
 J'ai mis la rigueur dans les obstacles rencontrés car, en plus d'utiliser la base de la gestion de projet (GitHub : project, wiki ; Clockify), il fallait aussi compléter les fichiers Excel liés au cours, ce qui était redondant et nous faisait perdre du temps. Un autre point que je trouve dommage : on n'a pas eu beaucoup de retours sur nos wikis, et certains n'étaient pas très clairs (ex : `cela ne vent pas du rêve`).
 
