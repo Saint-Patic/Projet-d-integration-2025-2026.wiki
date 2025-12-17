@@ -28,3 +28,11 @@ Je trouve que le projet était difficile à gérer au niveau des délivrables à
 Au niveau du groupe, tout le monde a su s'impliquer et apporter sa contribution, même si certains avaient moins de compétences techniques que d'autres. J'ai apprécié l'entraide au sein de l'équipe, où chacun a pu apprendre des autres et progresser.
 
 Un point qui pourrait être amélioré selon moi serait d'avoir des consignes plus claires par rapport à ce qui était attendu (notamment au niveau de l'intégration)
+
+# Demarcq Alexis
+
+Mon avis global sur le projet est plutôt mitigé. Il y a des points que j'ai adoré faire mais d'autre que je n'ai pas vraiment apprécié, du moins la manière dont ça a été demandé ou donné.
+
+Pour de ce qui est du positif, il s'agit surtout de l'ambiance de travail et la cohésion d'équipe. J'ai bien aimé aussi le principe de vouloir faire de l'intégration avec de l'électronique même si certains point n'ont pas été assez clairs. Tous les membres du groupe ont travaillés jusqu'au dernier moment. Chacun a aidé d'autres membres en difficultés si elles en avaient. Merci à Dubruille pour sont application en ce qui concerne git ou encore la partie électronique.
+
+Le plus gros problème que j'ai constaté dans ce projet concerne la communication entre profs et étudiants que ce soit pour les wikis ou alors les consignes. On a pas beaucoup eu de retour par rapport à nos wiki alors qu'on les a complété quand on nous a demandé. La partie intégration aussi n'a pas été des mieux expliqué et même par rapport au sujet du projet, si notre idée n'était pas assez pertinente, il aurait peut-être fallu nous le dire plutôt que de nous le caché ou de le dire dans certains feedback en sosu-entendu.
