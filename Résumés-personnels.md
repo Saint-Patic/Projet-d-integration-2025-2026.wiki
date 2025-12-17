@@ -18,3 +18,13 @@ Concernant le rythme de chacun, certains membres du projet n'avaient jamais util
 J'ai mis la rigueur dans les obstacles rencontrés car, en plus d'utiliser la base de la gestion de projet (GitHub : project, wiki ; Clockify), il fallait aussi compléter les fichiers Excel liés au cours, ce qui était redondant et nous faisait perdre du temps. Un autre point que je trouve dommage : on n'a pas eu beaucoup de retours sur nos wikis, et certains n'étaient pas très clairs (ex : `cela ne vent pas du rêve`).
 
 Comme points à améliorer, je pense qu'il faudrait préciser ce qui est considéré comme de l'intégration, car nous dire un sprint avant la fin que nous n'avons pas d'intégration et que, pour ça, on peut déjà se préparer à une seconde session n'est pas très encourageant. Concernant la redondance entre les excels et github, je pense qu'une centralisation dans github serait plus simple pour les profs et les étudiants. Cela permettrait de ne pas écrire la même chose à différents endroits et de ne pas naviguer entre plusieurs endroits pour tout trouver alors que github permet déjà d'indiquer qui a fait quelles tâches, pendant combien de temps et quand (pour ne citer qu'un exemple). Le clockify est toujours utilie car il faut un chronomètre pour compléter le github.
+
+# Antoine Bontems
+
+Ce projet d'intégration m'a permis de découvrir plusieurs aspects du développement d'une application mobile, notamment en utilisant React Native avec Expo. J'ai apprécié le fait de travailler en équipe, ce qui m'a permis d'apprendre à collaborer efficacement, à gérer les conflits de code via Git, et à comprendre l'importance de la communication au sein d'un groupe.
+
+Je trouve que le projet était difficile à gérer au niveau des délivrables à fournir, notamment avec les wikis, les fichiers Excel, le formulaire de fin de projet, etc... qui se répétaient et nous faisaient perdre du temps. Il aurait été plus simple de centraliser toutes les informations sur l'un des supports. Nous n'avons aussi pas eu beaucoup de retours sur notre projet (pas beaucoup de feedback sur le projet lors des démos, pareils pour les wikis), ce qui aurait pu nous aider à améliorer notre travail.
+
+Au niveau du groupe, tout le monde a su s'impliquer et apporter sa contribution, même si certains avaient moins de compétences techniques que d'autres. J'ai apprécié l'entraide au sein de l'équipe, où chacun a pu apprendre des autres et progresser.
+
+Un point qui pourrait être amélioré selon moi serait d'avoir des consignes plus claires par rapport à ce qui était attendu (notamment au niveau de l'intégration)
