@@ -26,3 +26,17 @@ Mon avis global sur le projet est plutôt mitigé. Il y a des points que j'ai ad
 Pour de ce qui est du positif, il s'agit surtout de l'ambiance de travail et la cohésion d'équipe. J'ai bien aimé aussi le principe de vouloir faire de l'intégration avec de l'électronique même si certains point n'ont pas été assez clairs. Tous les membres du groupe ont travaillés jusqu'au dernier moment. Chacun a aidé d'autres membres en difficultés si elles en avaient. Merci à Dubruille pour sont application en ce qui concerne git ou encore la partie électronique.
 
 Le plus gros problème que j'ai constaté dans ce projet concerne la communication entre profs et étudiants que ce soit pour les wikis ou alors les consignes. On a pas beaucoup eu de retour par rapport à nos wiki alors qu'on les a complété quand on nous a demandé. La partie intégration aussi n'a pas été des mieux expliqué et même par rapport au sujet du projet, si notre idée n'était pas assez pertinente, il aurait peut-être fallu nous le dire plutôt que de nous le caché ou de le dire dans certains feedback en sosu-entendu.
+
+# Lamand Cyril
+
+Ce projet n'a pas été facile pour moi car je n'ai pas eu le cours de gestion de projet de bac II, j'ai eu beaucoup de mal avec la prise en main de Git parce que j'ai dû l'apprendre sur le tas et que j'avais peur de faire des erreurs.
+
+Je n'avais pas non plus de connaissances en React Natif alors que les autres l'avaient déjà un peu pris en main. J'ai donc dû prendre le temps de me mettre à jour avec les autres.
+
+Vu que je n'ai pas eu d'autres projets comme devII et devIII, je n'avais pas l'habitude des tâches techniques comme mettre en place une base de données et mettre en place les API qui vont avec, alors je me suis occupé de la mise en place de toute la base de données avec les schémas pour. J'ai bien aimé travailler là-dessus et c'était encore plus chouette de la déployer sur un serveur qui m'appartient.
+
+J'ai trouvé très redondant le fait de devoir encoder plusieurs fois les mêmes choses à des endroits différents (un GitHub projet, un Excel, une enquête), j'ai eu du mal à me mettre à jour partout. Ce qui était aussi frustrant, c'était le fait d'avoir peu de lignes de code et de commits vu que je travaillais sur une base de données. Je devais souvent contacter les autres et il me contactait souvent pour que je lie leur code avec la base de données pour faire des procédures et limiter les accès inutiles pour créer un maximum de sécurité.
+
+Je trouve aussi dommage qu'on soit obligé de faire de l'électronique, nous avions mal compris l'importance de l'électronique au début du projet et pensions que l'admin, la gestion de données, la sécurité, la gestion de projet, le développement étaient suffisants pour être transversaux.
+Nous avions aussi beaucoup de problèmes de connexion à l'EPHEC, rendant l'avancement impossible sur place.
+J'ai eu aussi beaucoup de mal à gérer tous les projets en même temps et les deadlines qui se suivaient toutes.
